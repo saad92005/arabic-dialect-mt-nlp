@@ -1,0 +1,689 @@
+dialect	source	reference	gru_scratch	arabert_gru	marian_zero_shot	marian_finetuned
+acm	اني مديون له.	I owe him a debt.	It's your not tome.	I'm not to to .	I owe him.	I owe him.
+acm	فكرنا انه طبيعي لازم يتعاقب.	We thought it natural that he should be punished.	I thenk I can to se to toe toe toe toe.	I cant to  to  to  to  o ther  oot to  o ther .	We thought it was normal. It had to happen.	We thought it was normal to keep going.
+acm	واحد اسمه هنري كال يريد يشوفك.	Someone named Henry wanted to see you.	Com  ard dod to se  he be the bor  her so s se .	Ann  o  o  to  an  to ther  oot to  or.	One named Henry Cal wants to see you.	Somebody named Henry wants to see you.
+afb	أ أنت جائع ؟	Are you hungry?	Where is Mer?	What you you?	You hungry?	Are you hungry?
+afb	أكيد.	Certainly.	I want to .	Nat s ao.	Sure.	Sure.
+afb	إنه يمارس رياضة النزحلق في هوكايدو كل شتاء .	He skis in Hokkaido every winter.	We want to be to the e to  toe to se toe toe toe toe toe 	Men  o  s an  o to  o ther .	He does sleighing in Hokkaido every winter.	He plays skiing in Hokkaido every winter.
+afb	استجمع توم ما يكفي من الشجاعة لطلب علاوة .	Tom summoned up enough courage to ask for a raise.	Tom was 't aloos  n s sors an soon.	Tom want to  s to  o  o  o ther  oot to  o that .	Tom had enough courage to ask for a raise.	Tom had enough courage to ask for a raise.
+afb	استدعيت اللجنة فوراً .	The committee was summoned at once.	Nome s sust me some.	I want to  o t to  o ther.	I called the committee immediately.	The committee was summoned immediately.
+afb	اعتقد أنك تعرف لماذا استدعيتك .	I think you know why I summoned you.	You are 't alve to  the e to tor.	You are you to  ou ther  out 	I think you know why I called you.	I think you know why I summoned you.
+afb	السفر للفضاء سيكون شائعا في المستقبل .	Space travel will be commonplace some time in the future.	The presting to see  to see toe toe toe toe.	The s s s a s to  o  o ther .	Space travel will be common in the future.	Space travel will be commonplace in the future.
+afb	الكثير من الناس يحلمون بعطلات خيالية .	Many people dream about fantasy vacations.	The post s see  the e to s ere as toe .	The s s s o  o  o s aot 	A lot of people dream about fantasy holidays.	Many people dream of fantasy holidays.
+afb	الملل شائع .	Boredom is commonplace.	Nothe s s a s sore.	The s s is s ao.	Boredness is common.	Boredness is commonplace.
+afb	انا ذاهب الى المعمل	I'm going to work.	I mist not to .	I'm not to to to to .	I'm going to the lab.	I'm going to the lab.
+afb	انت تعيش في عالم الخيال .	You live in a fantasy world.	You sus  the  our  that what I was  to to tor.	You re you so  o  oot 	You live in a fantasy world.	You live in the fantasy world.
+afb	انه مجرد خيال .	It's just a fantasy.	Non't know me to .	She  o s oot 	It's just a fantasy.	It's just a fantasy.
+afb	اوكي	Okay.	You.	Nany.	Okay.	Okay.
+afb	زين.	Good.	Okay.	Ne s ao.	Zane.	Zane.
+afb	زينة.	Good.	Okay.	Ne s ao.	Decoration.	She's beautiful.
+afb	سافر توم تحت اسم مستعار .	Tom traveled under an assumed name.	I think Tom toest shon  hes as on.	Tom son't seat  o to ther.	Tom traveled under an alias.	Tom travelled under a pseudonym.
+afb	شنو؟	What?	What?	What are you?	What?	What?
+afb	شنو تبي؟	What do you want?	What so you want?	What re you ao??	What's up?	What's the matter?
+afb	شنو تبي الحين؟	What do you want now?	What's your naat?	What you so??	What time is it?	What time do you want?
+afb	شو هذا؟	What's this?	What do you?	What soe?	What's that?	What's this?
+afb	كان لدينا الكثير من المغامرات في رحلتنا .	We had lots of adventures on our trip.	I was  the se   on the  e  the  as  e  e  the e as .	I to s not  o t to  o ther .	We had a lot of adventures on our journey.	We had a lot of adventures on our trip.
+afb	لو سمحت.	Please.	Ohat s soon.	She  s ao.	Excuse me.	Excuse me.
+afb	ليش؟	Why?	What?	What re you?	Why?	Why?
+afb	ما أدري.	I don't know.	I don't know.	I don't to  oot.	I don't know.	I don't know.
+afb	مشكور!	Thanks!	That's soopp.	That !	Thank you!	Thanks!
+afb	ممتاز!	Excellent!	Okay.	That s ao.	Excellent!	Great!
+afb	من الجدير بالاهتمام تعلم الاسبانية .	It is worthwhile learning Spanish.	List is ao s so stast the seas.	Man  o  s to  o  s an  o t to  o ther  oot to  o  o ther .	It is interesting to learn Spanish.	It is worthwhile to learn Spanish.
+afb	من الصعب التمييز بين الواقع و الخيال .	Reality and fantasy are hard to distinguish.	List the  s a  the was  the sers ao s one.	The s s s o  o s an  o to  o ther  oot to  o to  or.	It's hard to tell between reality and fantasy.	It's hard to tell between reality and fantasy.
+afb	من الواضح انه خرب .	It's obviously ruined.	Let's so s s se s se the sest s se .	OOis s an  o ther  oot .	It's obviously ruined.	Obviously, he was ruined.
+afb	نحن مغامرين .	We're adventurous.	We want to seas.	I'm soot to to .	We're adventurers.	We are adventurous.
+afb	هذا يجعله جدير بالاهتمام .	It makes it worthwhile.	This is a se  he s are to re.	This is s is aot s aot.	That makes it worthwhile.	This makes him worthwhile.
+afb	هو يحب المغامرة .	He likes adventure.	He ss s se s sore.	He cant to .	He likes adventure.	He likes adventure.
+afb	وين ساكن؟	Where are you living?	Where is you?	Where re you so?	Where's the resident?	Where is the resident?
+afb	وينك؟	Where are you?	What?	Where you are you ao??	Wink?	Where are you?
+afb	يا له من مغامر !	How adventurous!	It's not that I mant to 	Nat you 	What an adventurer!	What an adventure!
+afb	يبدو واضحاً .	It seems obvious.	Opeat  oo soopl.	It's not to to .	Seems obvious.	It seems obvious.
+apc	انا بشغل معك.	I work with you.	Net you sory.	I'm not to to to to .	I'm busy with you.	I'm working with you.
+apc	ربحنا المباراة.	We won the match.	He wisted to toer.	We cant to  o ther .	We won the game.	We won the game.
+apc	شو كلمه؟	What is a word?	Do you soon Tom?	What so ?	Shaw's a word?	What's his word?
+apc	مرأتي رح ع السوق	My wife is going to the market.	What's your not to re?	Aany so  o  o  ous 	My woman's gone to the market.	My woman went to the market.
+apc	هي بتحكي عربي شويه.	She speaks a little Arabic.	He sest s so .	She cas  o  o to ther.	She's an Arab roast.	She's telling Arabic a bit.
+apc	Kif 7alak?.	How are you?	I was  to to tor.	We a  o  o  o ther 	Kif 7alak?	How's 7alak?
+arq	أرواح معايا.	Come with me.	Open s a sook.	I can  o to to .	Souls together.	I have souls with me.
+arq	أنا حابَس ما علاباليش علاش.	I'm stupid and I don't know why.	I'm not to toe to tor.	I'm not to  o to  o to  o to  o to  o to  o ther.	I'm stuck. What's wrong with you?	I just don't know what it's like.
+arq	أيوه، هادا وش رانا رايحين نديرو.	OK, this is what we are going to do.	We ween see , I'm not to tor.	Nis  s a  o  o  s to  o  ous to  o  o  ous to  o  o  our se.	Yeah, Hada and Rana Rayyan Ndero.	Yes, that's what we're going to do.
+arq	إدا راحت علينا لماشينا، نروحو فلكار.	If we should miss the train, we'll go by bus.	You should the past the e to se  the e to se to toe toe toe toe toe.	I  e t s to  s to   to   to   to   to   to  o  o  ou that  o t to  o  o  ou that  o the  o  o the  o  o  o the  o  o  o  out to  o  o  ou ther  o to  	If we go for our walk, we go to Volker.	If we should go for a walk, we'll go by bus.
+arq	إدا كانت النّار، عيّطو لـ119.	In case of fire, call 119.	It's not to  that I mas  to to toe to you.	I  s to   s to   to  o  o  o  o  ou that  o t to  o  o ther  o to  o  o ther  oot to  o  o  o  out to  o  o ther  oot 	If it's fire, turn to 119.	If it were fire, give it to 119.
+arq	إيكولِّي ملبعيد.	He's a distant relative of mine.	The bos   s be ther  or .	The sos  o  s aot  oot 	Echoley's away.	Eat free.
+arq	إيه، أرْواح تْعِيش.	Yes, please come.	Yes, I cane to .	Ye s s o  o  oot 	Eh, spirits live.	Yes, you may live.
+arq	ا اومبعد⸮	So what?	How are you sing?	What s ao?	I'm out.	Am I far away?
+arq	احضره في وقت قريب.	Bring it over soon.	I don't know the  oo  s do.	Ple s s oot  oot 	Bring him in soon.	Bring him in soon.
+arq	ادا تشوف غلطا، مادا بيك تسڨّمها.	If you see a mistake, then please correct it.	I thin  the tust the  as to to the that sous  the toe to toe toe toe toe toe toe toe toe toe toe.	You sus  ou t to  ou  to  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  	If you see a mistake, what Beck calls it.	If you see a mistake, what do you mean?
+arq	ادا تقرا ليپارۆل، ما عدهومش ڥريمان معنا.	If you look at the lyrics, they don't really mean much.	I don't know the was  to soe to soe toe toe.	You sus  ou t to  ou  to  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  	If you read Libar's, what's going on with us is Reeman.	If you read the book, they're not ready with us.
+arq	ادا ما تاكولش تموت.	If you don't eat, you die.	It's noary sord to .	You se to  o  o  o  ou the  o  o ther  oot 	As long as Taculch dies.	If you don't eat it, you'll die.
+arq	ازرب.	Hurry up.	May.	Fe  o .	Eat up.	Excuse me.
+arq	اسمحلي، تقدر تعاونني؟	Excuse me, but can you help me?	What se what what Tom?	Can you so?	Excuse me. You appreciate my cooperation?	Excuse me, can you give me a hand?
+arq	اسمح لي كي خلعتك.	Sorry I startled you!	You're nee  to see.	Ple s e  o  o .	Let me take you off.	I'm sorry I took you off.
+arq	اسمحي لي خلعتك.	Sorry I startled you!	Can  s sell soe.	Ple s e  o  o to .	Let me take you off.	Let me take you off.
+arq	اسّنّى، بغيت نقوللك حاجة.	Wait. I want to tell you something.	I tound to be to tout to to tour to to toe to sout 	I cant to  o t to  o  o t to  o  o to  o  out to  o ther  oot 	Hey, listen, I gotta tell you something.	Listen, I need to tell you something.
+arq	اُغسل يدّيك.	Wash your hands.	He wist  like me.	I want to   to  o ther .	Wash your hands.	Wash your hands.
+arq	افتح فومّك!	Open your mouth!	Aulk the post!	Ohat  o  ou.	Open your mouth!	Open your mouth!
+arq	افتح لبيبان.	Open the doors.	Opent to .	Oin  o to .	Open for Beppan.	Open the doors.
+arq	اقولو بلّ 'هاملت' پياس تع تيياتر لّي ژامي ما كتبو خير منها.	It is said that "Hamlet" is the most interesting play ever written.	It's not me that some that some to some to some tome tome tome.	I want to   t the   o   to   the  an  to   to   o  o  ou  the  s an  o t to  o  ou  the  o  o  ou  the  o  o  ou  s to  o  o  ou  s to  o  o  ou  s to	Say, 'Hamilt' Pias comes to me, 'My mother has not written better than her.'	They say "hammeled" is better for me than they write.
+arq	الّان هوا پۆات.	Allen is a poet.	The s s s a s reast.	I can  to  to to  o ther.	Now it's P...	Now it's a plum.
+arq	البارَح كانْ نْهارْ شْبَابْ.	It was a beautiful day yesterday.	The best a s a bout.	I want to   to  to  o ther  oot 	Yesterday was a guy's day.	It was a youth day yesterday.
+arq	الحوت يعيشو ف البحر.	Fish live in the sea.	The bost s s  the  e  the  e  e  e  toe s sor.	The s s s o  o  o s aot 	The whale lives in the sea.	The whale lives in the sea.
+arq	الدّار تاع توم تبنات في 2013.	Tom's house was built in 2013.	The s s s s s s s s s s re ng to ser.	The can  o  to  to  o  o ther  oot to  o ther .	Daddy Tae Tom adopted in 2013.	Tom's house was adopted in 2013.
+arq	الرّاجل كان ياكل لخبز.	The man was eating bread.	The e s s s s  s  e  the be the e as  or.	He want to  to  o ther.	The man was eating bread.	The man was eating bread.
+arq	الطاليانية ماشي واعرة.	Italian isn't difficult.	The bost s s s s bers.	The s s s oot 	The Italian is walking and a whore.	Italian is not a bitch.
+arq	الطونوبيل تاعنا طاحت أون پان.	Our car broke down.	Gree te  e  the  as  e  a te  as a a e.	The s s s o  o  s aot  o to  o ther.	The Tonobelle came to us on-Pan's grinding.	Our cobbler fell asleep on the bus.
+arq	العبرية لغة صْعِيبَة.	Hebrew is a difficult language.	The bost s s reston.	The s s s oot  o to  o.	Hebrew is a hard language.	Hebrew is a difficult language.
+arq	اللغة الأمازيغية راه عَنْدْهَا أَكَادِيمِيّة ضُرْكْ فِي دْزايَرْ.	The Berber language has an academy in Algeria now.	It's not toe some that sost s so s some to stor.	The s s s to  o  s an  o t to  o  o ther .	The Amazigh language has seen her academic assault in Dzeir.	The Berber language has a lot to do with you in Egypt.
+arq	المعلّم تاعنا ولد حرام.	Our boss is such a bitch.	The s s s s s s see  the best.	Se can  to  o ther .	Teacher Tedna is a Haram boy.	Our teacher is a very decent boy.
+arq	الي راتور⸮ الي برك.	Round trip? Only one-way.	The  is 's se the e to see to toe.	Gee s s a  o to  o ther.	To Ratur, to Burke.	To the rattour, to the plumber.
+arq	امپۆسّيبل علييّا نفهّم لك.	It's impossible for me to explain it to you.	The prest sing to see be.	Me you so ng to  o  o that  oot 	We understand you.	It's impossible for me to explain it to you.
+arq	انا قرعاجي.	I am curious.	I mist not to 	I'm not to to.	I'm a raccoon.	I'm joking.
+arq	اهي، لّيل راهي طويلا، اه ولّا لالا⸮	Well, the night is quite long, isn't it?	You sull Tom toe to se to to toe?	Ale , s a e s a e s as to  s an  o ther s an  o ther s an  o ther s ao  ou s to  ou s an  o ther s an  o ther  o  ou ther s an  o to  ou  s to  o  ou 	It's, uh, long night, uh, lala.	Is it a long night, or is it a long night?
+arq	اوكون غير قبلْت نعاون توم ب هادي لحاجا.	I should have agreed to help Tom with that.	We want to toe toe to toe to toe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe to	My was  o  o  s to  o  o  o  ou that  o the  o  o  o the  o  o  o ther  o to  o  o  out ther  oot 	Ocon did not accept Tom's help with Hadi Lahadha.	I wish I could help Tom with something.
+arq	اوكون غير نقدر نروح ل ژّاپۆن.	I wish I could go to Japan.	I want to s so the  s so to stoe.	I cant to  o  to  o  o t to  o  o ther  oot 	Ocon, we can't go to the door.	I can't go to Japan.
+arq	اومبعد، رحت، وشنو مرڨت بلّي نسيت ساكادۆ ديالي ف دارهوم.	After that, I left, but then I realized that I forgot my backpack at their house.	The post soe  to se to se to toe to e to see to toe toe toe toe toe toe toe toe toe toers.	I  o  o  o  o  o  o  o  o  o  ou t to  o  o t to  o  o  o t to  o  o  ou the  o t to  o  o  o t to  o  ou the  o t to  o  o  ou the  o to  o  o  ou th	After, I left, and Shawt passed, Blye forgot Sackad, Diyala V. Darhom.	After that, I went, and I almost forgot my ticket in their room.
+arq	ايبان راو واعي بواش راني نحّس.	He seems to be aware of my feelings.	I'm not to toe to toe to stant to toe.	Me can  o  to  to  o ther .	Eban Rao is conscious of Rani's senses.	I think he's aware that I'm not feeling well.
+arq	باش تكون پارفات، خصها ديفۆ واحد.	To be perfect she lacked just one defect.	It's not to to that to  the  as  to  the  as  to to to to tor to to tor.	It s to   s to   o   to   to   to  o  o  ou that  o t to  o  ou ther  o the  o  o  o  ou ther  o to  o  ou ther  o to  o  ou ther  o to  o  ou ther  o	Bash is Parvat, singled out by Dave.	What's the matter, Dave?
+arq	بالصّح الكون ما يخلاصش.	But the universe is infinite.	It s se  up  e  the  oo  the  e  ou  to see  oo soe toe.	Nen't so t to  an  o ther .	To the health of the universe is nothing.	It's true that the universe doesn't escape.
+arq	بالصّح عجبكم؟	But do you like it?	Are you say ?	Gat?	Yeah, you like it?	Do you like it?
+arq	بَرْكَاو ما تلومو في رواحكم.	Stop blaming yourselves.	Bot  ou  oo  s going to go.	Non't se to  o  o ther  oot 	Pleasure is what you blame in your favors.	You don't blame yourself.
+arq	بزاف!	That's a lot!	Hello!	Geall 	Bazaf!	Too much!
+arq	بغيت نريّح قدّام التاقة.	I want to sit near the window.	I have to se to toe to toe toe toe toe tome tome.	I want to  o  o to  o ther.	We wanted to rest before the chastity.	I should like to rest in front of the coat.
+arq	بنتي تحبّ الفاكية تاع الصيف: حبّ الملوك، الدلاّع، الخوخ.	My daughter likes summer fruits, such as cherries, watermelons and peaches.	I woll to toe toe toe toe to toe to toe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe soous.	Many so s to  o  s an  o t to  o ther  oot to  o  o ther .	My daughter loves the fruit of the summer: the love of kings, the lighter, the peaches.	My daughter likes summer fruit: the love of kings, the lights, the plums.
+arq	بنين بزّاف، ياك؟	It tastes very good, doesn't it?	Where are you sare an tas?	What you?	Sons of a bitch, Jake?	Too many boys, huh?
+arq	بوسطن ماشي كيما شيكاڤو ڤاع.	Boston is not at all like Chicago.	Bot  as  the seat Tom toest a s aas.	Many so s ao  o  o to  o ther.	Boston Machie Kima Chikafu Waa.	Boston is not at all like Chicago.
+arq	پاري هييا لمدينا شّابّا ڨاع ف لمۆند.	Paris is the most beautiful city in the world.	I think not stans an that sas a sast.	The  s s s to  s a  o  o  s to  o  o  o  ous to  o ther  oot s aot 	Barry Hey, we had a young man who didn't wanna.	Come on, Mary, we have a youthful city.
+arq	تاع منُّه هاذا؟	Whose is this?	Do you snow that I mane?	What so ?	Fuck him off, huh?	How much is this?
+arq	تبان لي حاجا انتيريسّانت.	It seems interesting to me.	Not s sust what I was  the s the s the se the ter.	Bou sou  o  o  o  ou ther 	I've got a need for an antisant.	It seems to me that there is something interesting.
+arq	تبغي السرمبق؟	Do you like mussels?	How are you sour?	What you so??	You want the syrup?	Do you want the saddle?
+arq	تتكلّم الفيليبّينيّة؟	Do you speak Filipino?	Do you saen a a ar?	What?	You speak Filipino?	Do you speak Filipino?
+arq	تديپاندي علا لكۆنتكست.	It depends on the context.	Mane s ae  s a se  on to .	I want to   to  o ther .	Tedipandy Ala you've been tucked in.	Tidibandi for you pretended to be.
+arq	تصحق سح تسقسي لاكيستيۆن باش تعرف لاريپۆنس⸮	Do you really need to ask the question to know the answer?	Do you seen se  e  the pann to sas  an  as a see?	You do you sou  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o 	You're gonna screw up Laxty's waist. You know Larip.	Do you need to ask questions about what the fuck you know about?
+arq	تَعْجبنا نَفس الموسيقى.	We like the same music.	Lise is not to tor.	I can  to  to  to  o ther .	We like the same music.	We like music.
+arq	تعرف كيفاش تصوق طونوبيل؟	Do you know how to drive a car?	What do you saen to to ?	Do you you to??	You know how to shoot a tonople?	Do you know how to shoot a car?
+arq	تعلّمت نعيش بلا بيها.	I learned to live without her.	I thenk to soo  the  oo soo s oo some.	I cant to  o t to  o ther.	I learned to live without her.	I have learned to live without her.
+arq	تقدر تديرها.	You can do it.	You may  sore.	You are you so to  o 	You can run it.	You can do it.
+arq	تقدر تسنّا شويّا.	Can you wait a bit?	Can you say ?	You are you so to  o  ou.	You can do it.	Can you wait a bit?
+arq	تقدر تهدر عشرا لوغات.	She is able to speak ten languages.	You are me tome.	You are you so  o  ou ther 	You could waste ten dialects.	Can you talk ten?
+arq	تقدري تحكِّيلي دهري.	Can you rub my back?	Can  ou car  our 	You are you so ng to  ou 	You can tell me forever.	Can you tell me again?
+arq	تكدب عليك كل وقت.	She lies to you all the time.	Can  ou so toe 	You are you soot 	She screws you all the time.	She lied to you all the time.
+arq	تكون حاجا لازم نپرۆڨراميها.	It would be something I'd have to program.	The e s ster  s soer.	Non't se to  o  o  o ther .	You're a need we need to pick it up.	It's something I have to do.
+arq	تلاقيت بيهُم في زوج في بلاد القبايل و جوّزنا نْهار شْبَابْ.	I met both of them in Kabylie and we all had a great day.	I told toe toee toe toe toe toe toe toe toe toe toestant ther sore.	I  o  e t to  o  to  to   to  o  to  o  o  o t the  o  o t to  o  o  o the  o  o the  o  o to  o  o  o the  o  o to  o  o  o ther  oot to  o  o  o  ou	I met them in a pair in the casket country and we won a guy's day.	I met both of them in Kabylie and we all had a youth day.
+arq	تلاقيت بيهُم في زوج في بلاد القبايل و جوّزنا نْهار قوّة.	I met both of them in Kabylie and we all had a great day.	I toing to be the bot the bout s sur s sur s sur s sust the s s some.	I  o  e t to  o  to  to   to  o  to  o  o  o t the  o  o t to  o  o  o the  o  o the  o  o to  o  o  o the  o  o to  o  o  o ther  oot to  o  o  o  ou	I met them in a pair in the casket country and we won a day of power.	I met both of them in Kabylie and we all had a strong day.
+arq	تهدر سبنيوليّا؟	Do you speak Spanish?	Can you going to go?	What you?	You're wasting Spinolia?	Are you speaking Spanish?
+arq	توحّشتني⸮	Did you miss me?	Do you say ?	What so?	You gave me a hard time.	Do you miss me?
+arq	توحّشتي طوم؟	Do you miss Tom?	Do you moss Tom?	What?	You freaked out, Tom?	Do you miss Tom?
+arq	تورّي برك بلّي نتا ماشي رۆبۆ.	It only shows you're not a robot.	You sous  is not sore this ther s sore.	I want to   to   to  o  o ther  o to  o ther .	Torrie Burke Blye Nata Machi R'ab.	Guess what. It's not okay.
+arq	توژور حبّيت كتر ليپارسۆناژ لّي عنهوم ميستار.	I always liked mysterious characters more.	Tom was s the s the  the  s s s re the s star  the sast the s do the terstant the s at s star.	The  os s to  s to  o  s to  o  o  o the  o  o ther  oot to  o  o ther .	Tour loved Keter Liberas... us... Lee Ehonom Messtar.	Tommy liked the rest of our diet because they cared for the Master.
+arq	توم بالاك كان قادر يقتل ماري لوكان ما حبّسوش جون.	Tom probably would've killed Mary if John hadn't stopped him.	Tom was  to  to  the  as  the  as  to toe to do.	Tom cand to  o  to  o  to  o  o ther  oot to  o that  oot 	Tom Balak was able to kill Mary if he wasn't locked up by John.	Tom balak was able to kill Mary if he hadn't locked John up.
+arq	توم تْلاقى بماري في بوسطن و ولّاو صْحاب عْزاز.	Tom met Mary in Boston and they became good friends.	Tom was 't toe to star  the ser the sers a treat 	Tom wand to  o  o  to  o  o  o the  o  o ther  oot to  o  o ther .	Tom met Mary in Boston and passed away with Azaz.	Tom met Mary in Boston and went to great lengths.
+arq	توم حلّاب.	Tom is womanizer.	Tom was  ore 	Tom sas  is to.	Tom Halab.	Tom is a liar.
+arq	توم دار ڤاع واش يقدر باش يخلّي ماري تعاونو.	Tom did everything he could to get Mary to help him.	Tom was 't se   the  as  the s a s Mary so to se the toe s so the the toe s a s Mary.	Tom can't se to  o  to  o  o ther  oot to  o that .	Tom Dar-Faa-Wash is able to vacate Mary Simcoe.	Tom took care of what Mary could do to help.
+arq	توم راح يشارع ماري.	Tom is going to sue Mary.	Tom was s Mary sors.	Tom can't seat  oot.	Tom's gonna hit Mary.	Tom will come to Mary.
+arq	توم راهم يعاونوه صحابو.	Tom's friends are helping him.	Tom was  t that Mary so s so s the sers.	Tom can't se to  o ther .	Tom Rahm is helping him out.	Tom is being helped by his friends.
+arq	توم زاد في أستراليا و كْبَر ثمّاك.	Tom was born in Australia and grew up there.	Tom was 't are to sery sory.	Tom cand to  o  o t to  o ther  oot to  o to  o .	Tom went up in Australia and grew up there.	Tom was born in Australia and grew up there.
+arq	توم عندو ماشينة تاع لا كريم.	Tom has an ice cream machine.	Tom was s are as tart to say.	Tom can't seat  oot to that.	Tom's at the mashina, okay? No cream.	Tom has no cream tea.
+arq	توم عندو ماشينة تاع ماييز.	Tom has a a popcorn machine.	Tom was s a s ars a srong.	Tom can't seat  oot.	Tom's at the mashina, Maes's.	Tom has no idea what he's doing.
+arq	توم قالّي بلي كان متزوج بماريا.	Tom told me he used to be married to Mary.	Tom was  the s a s Mary she  s a s Mary the tas Mary.	Tom cand to  o t to  o to to  o.	Tom said yes. He was married to Maria.	Tom told me that he was married to Mary.
+arq	توم قرصاتو عقرب.	Tom was stung by a scorpion.	Tom was 't alook.	Tom can't so to to .	Tom Pirate Scorpion.	Tom pinched a scorpion.
+arq	توم كان باغي يشري حاجة خاصة لماري لعيد ميلادها.	Tom wanted to buy Mary something special for her birthday.	Tom was 't to ser  that s s s strestant to stor.	Tom can't seat  o to ther.	Tom used to buy Mary a special need for her birthday.	Tom wanted to buy Mary something for her birthday.
+arq	توم كان خايف لوكان يسمعو كاش واحد.	Tom was afraid that somebody would hear him.	Tom was 't to  ou  to toe to you soe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe to	Tom can't seat  o to ther.	Tom was scared if they heard cash one.	Tom was scared to hear somebody.
+arq	توم كان عندو ڤاع واش يحتاج فالكابة تاعو.	Tom had everything he needed in his suitcase.	Tom was  t that s s s d the s ar  the s stay the s do the tor .	Tom can't seat  o to  o ther .	Tom had a fay-wash who needed a cup-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	Tom had a problem with his dog.
+arq	توم كان غارَق فتخمامو.	Tom was lost in his thoughts.	Tom can't are ting.	Tom can't seat  oot.	Tom was swamped and swollen.	Tom was drunk and drunk.
+arq	توم كان فَاطن، بصح ما قْدرش يتحرّك.	Tom was awake, but he couldn't move.	Tom was 't to  to  ou  to toe toe toe.	Tom can't se to  o  o ther  oot 	Tom was an intern, right? You couldn't move.	Tom was smart, but he couldn't have moved.
+arq	توم كان فدار ماري.	Tom was at Mary's house.	Tom was s Mary sory.	Tom can't seat  or.	Tom was a vader of Mary.	Tom was Mary's hostel.
+arq	توم لْقاوَه ميّت في الپارطمة تاعو.	Tom was found dead in his apartment.	Tom was 't aleas  the was  to ser.	Tom cand to  o  o t to  o ther .	Tom met him dead in Barthamma Tao.	Tom met him dead in his car.
+arq	توم ما راهش جايب ڤاع الخْبَر على واش صْرى لماري.	Tom didn't have any idea what had happened to Mary.	Tom was 't seer  s a s sore Mary sors Mary.	Tom can't se to  o  o  to  o ther  oot to  o that  o to  o ther.	Tom didn't bet Gabe Faye's news on Mary's snitch.	Tom isn't ready to tell Mary what he's doing.
+arq	توم ماكانش باغي يروح للمسيد هاذ الصباح.	Tom didn't want to go to school this morning.	Tom was 't toe to ser to toe toe.	Tom can't seat  o t to  o ther .	Tom McCannish Baggy is going to the Mister this morning.	Tom didn't want to go to school this morning.
+arq	توم ماكانش قادر باش يكمّل واش بْدا.	Tom wasn't able to finish what he'd started.	Tom was 't aleast to toe toe tor.	Tom can't seat  o to ther .	Tom McCannish is capable of completing the Wash Buddha.	Tom couldn't have finished what he looked like.
+arq	توم ما ولّاش للبيرو تاعو مور الغْدا.	Tom didn't go back to his office after lunch.	Tom was 't toe to star  ther s ars to tor.	Tom can't se to  o  o ther  oot to  o that .	Tom Ma Lash for Peru Tao Moore tomorrow.	Tom isn't at all like tomorrow.
+arq	توم ما يخرجكش من عقلك؟	Doesn't Tom drive you crazy?	Tom was  I can to se to 	Tom son't soe?	Tom, what brings you out of your mind?	Tom isn't taking you out of your mind?
+arq	توم ما يَقْدرش يجاوب ضوك.	Tom can't answer now.	Tom was 't alook to toe.	Tom can't se to  o ther .	Tom can't answer your answer.	Tom can't answer your questions.
+arq	توم مزْهور كي عَندو طَفلة كيما ماري.	Tom is lucky to have a daughter like Mary.	Tom was Mary shat Mary sors a seastay.	Tom wan't se t to  o  o ther  oot 	Tom's famous for being Kim Mary's kid.	Tom is happy to have a daughter like Mary.
+arq	توم هو اللي قالي وقتاش الاجتماع.	Tom is the one who told me when the meeting would be.	Tom was 't se   the  as  the s do tor.	Tom can't se to  o  o ther  oot 	Tom's the one who said it was a meeting call.	Tom was the one who told me about the meeting.
+arq	توم هو اللي ورالي كيفاش ندير.	Tom is the one who showed me how to do it.	Tom was 't to  the  as  the  as  the s the s or the e to s the e to tor.	Tom can't se to  o  o ther  oot 	Tom is the one who and Raleigh Kifash are running.	Tom is the one who wants me to do this.
+arq	توم و ماري ديسيداو يتزوجو في بوسطن.	Tom and Mary have decided to get married in Boston.	Tom was 't seas  o that some to stay.	Tom can't se to  o  o ther  oot 	Tom and Mary Desedao get married in Boston.	Tom and Mary are getting married in Boston.
+arq	توم يْبَانْ وَاعَرْ.	Tom looks strong.	Tom was don't know.	Tom sas  oot to to .	Tom's fucking naked.	Tom's strong.
+arq	جڨاب لي ربّي حاجا ماشي كيف كيف كيما تخمّمّلها بعد ما تعطيها لوقت.	I suppose it's different when you think about it over the long term.	My father s seas  the se s so tore the seas  on then s sore.	I to   s to  o  to   to   to   to  o  o  o  o  o  o  out that  o the  o  o the  o  o the  o  o the  o  o to  o  o  o  out ther  oot to  o  o  ou ther 	Answer me, my Lord, I will make a go of it. How can I put it to rest after you give it time?	Please come to me and find something that's not the same as thinking about it after you give it time.
+arq	جون ماكانشو هنايا.	John isn't here.	We want to ser.	Jene s ao  o to ther.	John Macancho is here.	John wasn't here.
+arq	جيم ضرب لها البيانو.	Jim accompanied her on the piano.	Mon  s as what I wont to soo.	Jann  o  o to  o ther.	Jim hit her piano.	Jim hit her piano.
+arq	حاب حاجا تشربها⸮	Would you like something to drink?	Do you see the e to toe toe toe?	I to  o  o  o  ou the  o  o  ou to  o  ou ther 	Habb Hajja, you drink it.	Would you like something to drink?
+arq	حاجا ماشي مليحا؟	Is it bad?	What's your not to tore?	What so s ao??	What's going on?	How much isn't good?
+arq	حبّس! راك تحرج فيها!	Stop it! You're making her feel uncomfortable!	You speak Arge!	You are you sou 	Rack's embarrassed!	You're embarrassed!
+arq	حبّيت بابور يدّيني بعيد علا هنا.	I want a boat that will take me far away from here.	I don't know the was  toe.	The  os s o  o  s to  o  o  o ther  oot s an to to  o to  o ther .	I loved a puppy hand me a long way up here.	I liked a lot of hands around here.
+arq	حبّيت نعاونك.	I'd like to help you.	I can  to  toe.	I can  o to  o to to .	I loved your help.	I'd like to help you.
+arq	حتانا بانتلي هاكدا.	I think so, too.	I thenk to stoe to toe.	We can  o  to  o ther.	Even Bentley Hackda.	We both have a problem here.
+arq	حتّا واحد ماجا.	Nobody came.	None see  on.	Nen  o  o  o  o that  or.	Even one Magga.	Even someone is coming.
+arq	حتّا واحد ما يفهمني.	Nobody understands me.	None sook what soo.	Nen  o  o  to  o  o that  or.	Even one who understands me.	Even someone doesn't understand me.
+arq	حساباتلي خوه.	I mistook him for his brother.	I'm ston't toe tor.	I cant to  o to ther.	My math is a cheek.	I count his brother.
+arq	حنا حباب قدم.	We're old friends.	Nease wer soo.	Le can  o to to .	We have a foot lover.	We like feet.
+arq	حنا صحاب قدم.	We're old friends.	Nen are soon.	We can  o to to ther.	Hey, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys, guys.	We are old friends.
+arq	حنا ماشي كامَل مَن بوسطن.	Not all of us are from Boston.	We need to see  on to e.	We can  o  o t to  o ther .	We're walking all the way from Boston.	It's not all Boston.
+arq	حَنْدِير لاتاي.	I'll make the tea.	I have to toe toe.	The s s a  oot 	Ender Latai.	I want to stay put.
+arq	خْرَا!	Fuck!	What?	Geall!	Gone!	Come on!
+arq	خرجت ملمسيد عندها عامين.	She left school two years ago.	My neen s a sors a soo.	She was  o  to  o t to  o ther .	She went out for two years.	She went out yesterday two years ago.
+arq	خويا يُغلَق عِينِيه كي يكون يشرُب.	My brother closes his eyes when he drinks.	Let's see  the  as  e  the was s aested the e as .	My sou  s to  o  o  o  ous to  o  o ther some to  o  o to  o  o to  o  ou.	Khoya closes his eyes to be drinking.	My brother closes his eyes to drink.
+arq	دَارْهَا مالْڤري وْعَدْ بلّي ما يْديرهاش.	He did it even though he had promised not to do it.	The s not what bot  on to .	I to n't se t to  o  o ther  oot to  o that  o to  o ther.	Malvery turned it around and promised to do what he'd run.	She's home because she's promised that she will not do that.
+arq	دايما نروح لّمسيد نمشي.	I always walk to school.	I man  oo soon to soo.	I cant to   to  o to ther.	We always go for a walking mr.	I always go to school for a walk.
+arq	دايمن يشكييو	They always complain.	I'm soa  a say.	We s so  o 	Damien Chiquiyo.	He always complains.
+arq	درك راني عايش مع خالي.	Now I live with my uncle.	I want to soo soo.	I cant to  o to to  o to to  o.	Rani's flag lives with my uncle.	He realized that I was living with my uncle.
+arq	درك راني عايش مع عمي.	Now I live with my uncle.	I mist in to soo.	I cant to  o to to  o to to .	Rani realized living with my uncle.	He realized I was living with my uncle.
+arq	دّنيا بلا لامور ما عندها حتّا معنا.	Life without love is just totally pointless.	It ss see s sust see  s see s see s seest.	Non't se t an  o t to  o ther  oot to  o that  o to  o ther .	He owed us nothing. She doesn't even have things to do with us.	The world has no things to do with us.
+arq	دّنيا تخلاص باش نقدر نفهّم حاجا.	It would take forever for me to explain everything.	It ss sust the  as  the  as  the  e  the  e  s so te  s so toe to see toe toe toe toe toe.	Be to  o  s to  o  o  o  o  o the  o  o ther  oot to  o  o ther  oot 	"Despite Bash's salvation, we can understand a need."	The bottom line is that I can explain a thing.
+arq	دوكّا، مويرال في عمرها 20.	Muiriel is 20 now.	The e s cas  is a  e  e  e  e  e  e  e  e tor.	Many s s ao  s ao  o ther .	Duca, Muiral's 20.	Duke, she's 20.
+arq	دير بالك على لطفل لقبيح.	Keep an eye on the naughty kid.	It was  oo  o  o  to soo soo .	Poe s not to  o ther .	Dig your balls on for a kid who's an asshole.	Take care of the ugly child.
+arq	ديمۆقراطييا هييا لافۆرم لعيّانا ڨع تاع لحوكم، حاشا لخرين لّي تّجربو من قبل.	Democracy is the worst form of government, except all the others that have been tried.	I was  to sound to soon then sous  on to soe toe toe toe toe toe some tome.	I  o  s to  s to   o  s to  o  o  ou that  o t to  o  o  ou that  o the  o  o the  o  o the  o  o  o the  o  o  o ther  o to  o  o  ou ther  oot 	Dim... the earrings... Hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey... hey, hey... hey... hey... hey, hey... hey... hey..	Come on, dummy, let's have a good eye for you, but it's not like everyone else has tried before.
+arq	راح نهدر مْعا الشيخ.	I'll speak with the teacher.	I'm going to go to tor.	I cant to  o t to  o to  o ther.	We're gonna waste with the sheik.	I'll talk to the old man.
+arq	راح هاداك الضباب.	The fog has lifted.	She wee t toe toe toe.	It's s on to  o to to  o to .	The fog's gone.	This is the fog.
+arq	راح يجي غدوا؟	Will he come tomorrow?	What's your ngant to ?	What so  o ?	They're not gonna make it?	Will they come tomorrow?
+arq	راك تقول بلّي خبّيت جمالك بلعاني⸮	You are saying you intentionally hide your good looks?	Are you saen to sark that I mas  the sast?	Are you you sou ?	Rack says yes. I hid your beauty with my guts.	Are you saying that I have kept you beautiful?
+arq	راك تهضر علييا⸮	Are you referring to me?	Are you say that?	You you you so??	Rack's coming over Alia.	Are you kidding me?
+arq	راك رايح ترقد ؟	Are you going to sleep?	Are you say Tom?	What you you so??	Rack-a-doodle-doodle-doo?	Are you going to sleep?
+arq	راك سور⸮	Are you sure?	What's you?	You you you so?	Rack Sur...	Are you kidding?
+arq	راك هايل.	You look stunning!	He was  to stor.	You are you 	Rack Hale.	You're joking.
+arq	راكو هايلين.	You look stunning!	You are you.	You sou  o  oot.	Rako Helen.	You've got a lot to do.
+arq	راني انتيك.	I feel great.	I want you.	I cant.	Rani Antic.	I'm antisocial.
+arq	راني باغي نشري موطو جْديد.	I want to buy a new motorcycle.	I'm going to go to to to 	I mant to  o to to .	Rani Baggy published a new Moto.	I want to publish a new book.
+arq	راني رايح نشري بارابلي جديد.	I am buying a new umbrella.	I'm going to go to to to tor.	I'm not to to  o to to to .	Rani Wraith published a new Barbley.	I'm going to publish a new barbie.
+arq	راني فرحان كي درت هاذ الشي على جالي.	I'm happy that you did that for me.	I want to  to  to  to to toe to some tome.	I want to  o  o t to  o to  o to  o ther .	Rani Farhan Ki turned this thing over to Jali.	I'm so happy that I turned this thing on my phone.
+arq	راني قادَر نخمَّم و نحلَم بلونجلي.	I am able to think and dream in English.	I want to be to to to to to tor.	My can  o t to  o ther  oot 	Rani's driving a breeze and dreaming of Blongley.	I can think and dream of the blues.
+arq	راني قريب نهبل.	I'm about to lose my mind.	I want to soo.	I cant to to .	Rani's close to Senzel.	I am so close to being robbed.
+arq	راني مسقسي روحي شحال رايحا طّوّل.	I wonder how long it's going to take.	We are you going to go?	I mant to  o to  o to to  o to .	Rani, my psychic mausoleum, is a wind-slinging shawl.	I asked myself how long it would have been for.
+arq	راني نتعلم التركمانية.	I'm learning Turkmen.	I can to sour  the was .	I cant to to to .	Rani is learning Turkmen.	I am learning Turkmen.
+arq	رانِي نحلَم تكون عَندي شركة تاعي.	I dream of having my own company.	I can to go  oo  ou 	Bere s o  o  o  s to  o ther  oot to  o to  o to  o that .	Rani, we're dreaming of having my own company.	I'm dreaming of having my own company.
+arq	راني نسالهالك.	I have a bone to pick with you.	I want to sou.	I cant to to 	Rani gave it to you.	I'm asking her for you.
+arq	راها جزايرية.	She's an Algerian woman.	She's my sist.	She s s oot 	Raha Jazairia.	She's an Algerian.
+arq	راه سخون الحال هنا.	It's hot out here.	It's not to tor to tor.	The s s oo  o s oo.	He saw the heat here.	It's so hot in here.
+arq	راهو كاين الجليد في الطريق. ما تخلّيهش يصوق.	The road is frozen! Don't let him drive!	His is aee s a s a s sers a a seas.	The sos  s to  o  s an  o ther  oot to  o  o ther .	Rahoo Kane, the ice is on the way. What you give him, he's clapping.	There's snow on the way. Don't let him wake up.
+arq	راهو هنا لپرۆبلام.	Therein lies the problem.	The e see  is a post.	The s s s oot 	Raho is here for Per Plam.	He's here for a week.
+arq	راهي تسقسي كيفاش هادي تكون پۆسّيبل.	She's asking how that's possible.	It's noat to some that I mas  to some.	She s s e  o  o  o  out to  o  ou ther some to  o  o  ou ther 	Rahi is waking up the Hadi Kifash to be a p. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	Please ask what the answer is.
+arq	راهي تمشط للعود.	She brushes the horse.	The 's not to see.	She s s o  o  oot 	Rahi combing for the stick.	She's combing the horse.
+arq	راه يهدَر مْعاهم بالأمازيغية.	He's talking to them in Berber.	It's noary was a sores a sors.	She can  o t to  o ther .	Rah is wasting with them in Amazigh.	He's talking to them in Berber.
+arq	راو يبرا بلعقل ملمرض ديالو.	He is slowly recovering from his illness.	He s st fre  is the e a s a .	Se cant to  to  to  o ther .	Rao Yebra Baltha's mind is sick of Diallo's disease.	It's difficult for him to understand what is wrong with him.
+arq	رايحا تدّيلي بزّاف وقت باش نفهّملك بلّي ما راهيش رايحا تمشي.	It would take me too much time to explain to you why it's not going to work.	It sust never to  an  the  as  the  an  the  as  to  our soe toe toe toe toe .	I want to   to   to   to  o  o  o  ou the  o  o  o t to  o  o  o  ou that  o to  o  ou ther  o to  o  ou ther  o to  o  ou ther  oot 	Go ahead and spoil the time of Bash. We understand you. Yes, Raheish, go ahead.	It is too late for me to explain to you that he isn't going to go.
+arq	رايحا تسقاملك € 30.	This will cost €30.	She feee the e a s a te  e  e  as te .	It sou  o  o  o  o  o  out to  o to  ou.	Go ahead. You're 30.	It's almost thirty o'clock.
+arq	ربحت لاكورس.	Did you win the race?	I have me tome.	I cant to to  o to ther.	I won Lacores.	I have won the cards.
+arq	رجّعلي سْتِيلُويَا.	Give me my pen back.	It's aou soust.	I want to   to  o ther .	My leg's gonna slow down.	Please come and get it.
+arq	ريّح ما تشوف فييّا شغول انسان "نۆرمال".	Stop seeing me as a "normal" person!	"The  is  e   is  t the  e  e  e  e  the e " "I did the des.	You se t not  o  o  ou ther  o to  o  ou ther s aot 	The wind of what you see is a man's busy "n... sand."	The wind is never seen in a man's busy world.
+arq	زاد القاز في السومة.	Gas prices are up.	The s a s a s a  s a ser.	She was  o  to  o ther  oot 	The gaz has increased in the venom.	The gauze has increased in the venom.
+arq	زدت و كبرت في دزاير.	I was born and grew up in Algeria.	I have to s so s some.	I cant to  to  o t to  o ther  oot 	I grew up in Dzayer.	I grew up in Zaire.
+arq	زيري عيط.	Ziri died.	See  s ser ans.	Fe  is ao..	Zerry Att.	The price is high.
+arq	ژامي ما عندك لوقت ل حوايج امپۆرتانت!	You never have time for important things!	You are 't aeve to say that I mas  the ser don't know.	You are you se t to  ou  to  ou the  o  ou ther s oou the  o  ou ther sou to  o  ou ther some 	Mom, you don't have time for an MPG!	You really don't have time for mittens!
+arq	سَقْسيتو إذا كمّل يصبغ البِيت.	I asked him whether he had finished painting the room.	But s sour  he s so d this the some to some the sest s some.	I want to   to  to   to  o ther  oot to  o that  o to  o ther .	I'm gonna be mimic if it's full of Pete's dye.	I asked him whether he had finished painting the house.
+arq	سلّم على الدّراري تاوعك.	Give my love to your kids.	My was  he s a s a s stard the ser.	You se  o  o  o  ou the  o  o to  o  ou ther some 	Say hello to your chastity.	Say hello to your family.
+arq	سمحلي، مي خلّيني نوجّه تلاتا ليزيرّار ف لارتيكل لّي من فوق.	Excuse me; allow me to point out three errors in the above article.	It ss not to se  the post then s so s s s s s e  to se to se to se to se to se to see .	I  o s to   s to   o  o  o  o  ou that  s to  o  o  o  ou that  o t to  o  ou ther  o the  o  o  o  ou ther  o the  o  o  o  ou ther  o to  o  ou ther	Excuse me, Mi, let me head over to Lizard's for me from upstairs.	Excuse me, may I ask for a visit to visit the office from above.
+arq	شجّع توم باش يدِيرها.	Encourage Tom to do it.	Nou s to  thing to some.	Tom son't seat  o to  o ther.	Tom Bash encouraged her to run it.	Tom encouraged him to do that.
+arq	شحال راك باغي تخلص؟	How much do you want be paid?	What's you don't know?	What you sou?	Rack Baggy's shilling. Get rid of it?	How much do you want to get rid of?
+arq	شحال عندك من صاحابك في الفايسبوك؟	How many friends do you have on Facebook?	How are you say to to to toe?	How you sou to ?	Who's your guy in Facebook?	How many of your Facebook friends do you have?
+arq	شْحَال كايَنْ؟	How many are there?	What's you?	What?	Kane's scarf?	How much is there?
+arq	شريت دلاّعة؟	Have you bought a watermelon?	Han you say  in ar?	What you so??	You bought a firefighter?	Did you buy a favour?
+arq	شريت طونوبيل جْديدة، شريتها جْديدة.	I bought a new car. I bought it new.	I want to sous  oo  to to to to toe toou.	I want to   to  o  o  o  o t to  o  o  out to  o  o ther  oot 	I bought a new tonople, I bought a new one.	I bought a new car, I bought a new car.
+arq	شعر طوم صح قصير.	Tom's hair is really short.	I don't know.	Tom sas  is to to.	Tom's hair is short.	Tom's hair is short.
+arq	شفت هادا؟	Did you see that?	Did you seen Tom?	What so you?	You saw Hada?	Have you seen this?
+arq	شفت هادي؟	Did you see that?	Did you saen Tom?	Wat you so??	You healed Hadi?	Have you seen this?
+arq	شفتو؟	Did you see it?	Hiw you say?	Wat you?	Lips?	Have you seen?
+arq	شفتو كي كنت فلامبطون؟	Did you see him while you were at Lambton?	Do you speak The ?	What sou do you to??	Did you lip like you're a plumber?	Did you see how lazy you were?
+arq	شْكُونْ أحسَنْ قنّاص؟	Who's the better hunter?	What she e a e toe?	What?	Better suspect sniper?	Who's the best shooter?
+arq	شكون هو الحيوان اللّي تحبّو بزاف؟	What is your favorite animal?	What's you going to go?	What so you?	Chuck is the animal that you love with Zaff?	Whom do you like very much?
+arq	"شكون⸮" "يمّاك.".	"Who is it?" "It's your mother."	"That s cas sisk?	"The  o  s a e  o  o  o  ou  s "o " "" "" "o " "o" "o " "o" "o " "ou that  is "o" "o" "o " "ou that  se " "o" "o " "ou that  s "o " "o" "ou that  s an	Chuck, Mack...	"Screaming," "Mock."
+arq	شميت وحدة.	I smelled one.	I love you.	I cant to to to .	Schmidt's a unit.	I smelled alone.
+arq	صحّا علا لكسپليكاسيۆن ديالك.	Thanks for your explanation.	My father see  the e as ter seestans.	You se t e  o  o  o  o ther  oot 	All right, let's get this over with.	Please pay attention to your computer.
+arq	صحَّحت روحي.	I corrected myself.	I want to go.	Me can  o t to that.	I corrected my soul.	I fixed up my soul.
+arq	صح طلب سّماح، بصّح مازالني زعفان.	Even though he apologized, I'm still furious.	I was  to to to the to do the toe s the se the e to s toe to what I mon  to toe to what I mont to toe.	Yen  ous  o  o  o  s to  o  o  ou that  s to  o  o ther  oot 	Yeah, he asked for permission. Hell, I'm still a freak.	He asked for permission, but I'm still mad.
+arq	صعيبا تهضر مليح رومييا ف 2 ولّا 3 سنين.	It's quite difficult to master French in 2 or 3 years.	My father sis  is a sestast s sestins shes a sers.	Noe  o  s to  o  o  o  o  o  o the  o  o that  o to  o ther  oot to  o  o ther  oot 	It is hard to see Meleh, a Roman, at two, but it is three years old.	It's hard to keep going till three years ago.
+arq	طروطار درك، ما نقدرو نديرو والو.	It's too late to do anything about that now.	I can to sous to to you.	I cant to  to  to  to  o ther  oot to  o to  o ther .	The Tartar of the Gendarmerie, we can't appreciate Ndero Wallace.	The way you've seen it, they can't do that.
+arq	طوم أطالي كريُّون.	Tom gave me a pen.	Tom is 't sink no some.	Tom was s ing to to.	Tom, italian kryon.	Tom is Italian.
+arq	طوم خدم لك هادو ليك.	Tom made these for you.	Tom was 't tor  oo tor.	Tom can't se to  o to that.	Tom served you Hado Lake.	Tom served you this afternoon.
+arq	طوم راو واقف فلكوانا تع اشّومبرا.	Tom is standing in the corner of the room.	Tom was 't aleas  oo soo soe.	Tom was s ing to to to .	Tom Rao stood up, and assholes were filled with Ashombra.	Tom's standing in the room.
+arq	طوم راو واقف فلكوانا تع لبيت.	Tom is standing in the corner of the room.	Tom was 't sere to sore to sore to sore.	Tom was s is to to to .	Tom Rao stood up, and the two of us went to a house.	Tom is standing at home because I'm tired.
+arq	طوم رقيق بزّاف.	Tom is very slim.	Tom was 't are you.	Tom cas s aot  oot.	Flavored Tom.	Tom is very kind.
+arq	طوم صغير بشويّة برك على ماري.	Tom is only a little older than Mary.	Tom was 't are to s Mary sors.	Tom can't se to  o to that.	Little Tom with a pond barbecue on Mary.	Tom is a little girl with a plum on Mary.
+arq	طوم عمرو ما ينسى يقول صحّا.	Tom never forgets to say thank you.	Tom was 't are to s ars.	Tom can't se to  o to that.	Tom Amr, who forgets, says right.	Tom never forgets to say thank you.
+arq	طوم لقى ماري مخبية في البلاكار.	Tom found Mary hiding in the closet.	Tom was 't allowe  to toe to .	Tom can't se to  o that  or.	Tom threw Mary's hideously in the Blakar.	Tom found Mary hidden in the plumbers.
+arq	طوم و ماري راهوم يلّعبو في البوكير.	Tom and Mary are playing poker.	Tom was 't allow to  s a s so s so s soor.	Tom cand to  o  to  o  o t to  o ther  oot to  o to  o that .	Tom and Mary Rahum are playing poker.	Tom and Mary are playing poker.
+arq	عجبكم لحال؟	Did you have fun?	How are you?	Gat?	You like it?	How do you like it?
+arq	عشر سّنين راهي وقت بزّاف لواحد يسّنّاها.	Ten years is a long time to wait.	It sount to to to you to to to that I mant to to to to to to toe to toe to toe to toe.	The  os s to  s to  o  o  s an to  o ther  o to  o  o ther .	Ten years bet a false time for one that we've aged.	Ten years is too much time for an old man.
+arq	عطيت لو للكلب ياكل ولاّ مازال؟	Have you fed the dog yet?	Where is the pook to se?	What you sou to  o  ou?	You gave Lou to the dog, and he still doesn't eat?	Did you give Lou the dog that still eats?
+arq	علابالي واش راه باغي يشري توم.	I know what Tom wants to buy.	I want to so do Tom wont to sook.	I to not to  o  o  o  o  ou the  o  o  o to  o  ou ther  oot 	Alabali Wash Rah Baghi Sherry Tom.	I know what Tom wants to buy.
+arq	علاش تخدم هنا.	Why do you work here?	It's ao  our not to tor.	What you sou to?	Alash serves here.	Why are you working here?
+arq	علاقدّاش لحق طوم لّهنا.	What time did Tom get here?	It's aou  oo  our mo.	Tom son't seat  o ther .	I haven't caught Tom here.	Tom wasn't arrested here.
+arq	على بالْهم بلّي عَنْدي الحق.	They know I'm right.	It s soe s so s be the e to stor.	She  o  s to  o  o  o  ous to  o  o ther .	On their mind I have the right.	It seems to them that I have the right.
+arq	عْلى حْساب الشوفة الحرب مازال ما خلاصتش.	It seems that the war is not over yet.	We wast to to to to toe to toe toe toe toe toe.	Non't se t to  o  o  o  o ther  oot to  o  o that  o to  o ther .	On the rat count the war is still what I'm gonna get.	It seems that the war has not yet ended.
+arq	عْلَى وَاشْ؟	About what?	Where are you?	What?	On a snitch?	What?
+arq	عمري ما نشرب لاتاي.	I never drink tea.	I have toe see toe.	We cant to  o to  o ther.	I'm not drinking lattie.	I never drink tea.
+arq	عندك المعلومات اللّي تكفي باش تكملي؟	Do you have enough information to go on?	Do you susk that Tom was the say?	You you you tou to ?	You have enough information for Bash to complete?	Do you have enough information to go on?
+arq	عندو رّوز؟	Does he have rice?	What s you want?	How so  o  o  o  ou 	Where's Rouse?	When's the price?
+arq	عندي تمنيا خاوة.	I have eight brothers.	I have to some tor.	I have to  oot.	I have empty wishes.	I have a sister's wish.
+arq	عندي حلم.	I have a dream.	I have to soo.	I have to  oot.	I have a dream.	I have a dream.
+arq	عيّطت علاخاطرش سرقولي لكارت كريدي.	I'm calling because my credit card has been stolen.	You she theuld the  as  to the toe tome.	I to  s to  o  to  o  to  o  o the  o that  o to  o ther .	I've given you the risk of stealing me to Crate Creedy.	She gave me the risk of being sent to Creedy's car.
+arq	عيّطلي فلبيرو.	Call me at the office.	She list s s qur.	Me  a  o  s aot  o to  o ther.	Eytali Filbero.	It took me three o'clock.
+arq	غدوا ما نقراوش.	We have no school tomorrow.	The s s s s s s sompe.	I cant to  o t to  o to  o to to  o.	Let's get some dictionaries.	Tomorrow we will not talk.
+arq	غير توم االلي ما يعرفش ماري هنا.	Tom is the only one here who doesn't know Mary.	Ann to what Tom was  to so don't know.	Tom son't se t to   s an  o ther  oot to  o  o ther .	Tom Ally changed what Mary knows here.	Tom changed why Mary isn't here.
+arq	غير دخلت لشّمبرا خرج.	He left the room as soon as I entered it.	She was  to soo  ore to toe toe toe.	He to  s an  o t to  o ther  oot to  o that  oot 	Other than getting in to champagne, he's out.	He left the room as soon as I entered the room.
+arq	فلسطين يقولولها بالعربية "فلسطين".	Palestine is called "Filastin" in Arabic.	"She foul  is  e  is " "I like is not toe toe see ." "I like the see d " What I don't know.	The s s s s a  o  o  s to  o  o  ous to  o  o  our se.	Palestine says it in Arabic, "Palestine."	Palestine says it in Arabic "Palestine."
+arq	ف لّوّل، راني رايح ندير شيما تع سّيت انترنات ژديد ديالي.	First, I'm going to do an outline of my new website.	An  I mest the peas  e  the  as  e  s see   e  as  an s soe toer.	I  o   to   to   to  o  o  o  o  o  ou t the  o  o  o  o  o  ou the  o  o  o t to  o  ou the  o  o  o  ou the  o  o  o  ou the  o  o  ou the  o  o  ou	F. Lowell, Rani Rayeh Ndir Shima is a C.I.I.	Back then, I'm gonna do something stupid for my computer.
+arq	في زوج خْدمنا في بلاد القبايل.	We both worked in Kabylie.	It ss sust for  the s s sore.	My want to   to  o  o  o ther  oot 	In our service pair in the casket country.	Our husband served in Kabylie.
+arq	في عمري 25 سنا.	I'm 25 years old.	She ee  is nee.	I cant to  o to ther.	I'm 25.	I am 25.
+arq	قادر نسّنّا برك.	I can only wait.	I want to soo.	Many so t s aot 	We've forgotten your blessings.	We forgot to bless you.
+arq	قاع التواقي راهُم مغلوقين.	All of the windows are closed.	My was a don't anestast.	My can  s to  o ther .	The bottom of the condom is locked up.	The bottom of the wall is closed.
+arq	قالتلِي راني خايْفة منَّك.	She told me that she was afraid of me.	I then  to stod to do.	I want to   to  o ther  oot 	Rani told me she was scared of you.	She told me that she was afraid of you.
+arq	قالتلي ما تمسنيش.	She told me not to touch her.	It s you sust re to stre.	She so s to  o  o to  o to  o .	She told me what tossinish.	She told me not to touch me.
+arq	قبل ما تعرفها نتا، تكون نتا ف لجرنان.	Next thing you know, you'll be in the papers.	It ss nee  s so s go  to see  to se.	You don't se t en  to  e t to  o  ou that  o t to  o  ou ther  o the  o  o  o  ou ther  o to  o  ou ther  o to  o  ou ther  oot 	Before Nata knows it, it's Nata F for Greenan.	Before you know it, you'll be back in Green.
+arq	قدّ ما تاكُل المشماش نتاع كوتشا، قدّ ما تبغي تزيد تاكُل.	The more you eat Kuqa's apricots, the more of them you'll want to eat.	It's your not the tart to that to you say to toe.	Aen  o  e t s an  to  to  o  the  o  o  o  ou that  s to  o  o  ou ther  o ther  o to  o  ou ther  o to  o  ou ther  o to  o  ou ther  oot 	You can't eat the apricot. You want to eat more.	You may not eat the candles because you want to eat more.
+arq	قريب ما كان حتّى واحد في هاديك الصالة.	There was hardly anyone in the room.	I think I can to be to to toe toe toe toe toe toou.	I can't se to   to  to  o ther  oot to  o that .	Close wasn't even one in your gym.	He wasn't even close to anyone in this room.
+arq	قريب ماكاين حتى كتاب.	There are almost no books.	Men s a se  s are.	It's not to to to to .	McCain's cousin even wrote a book.	It's almost a book.
+arq	قعدو بلا لسان.	They were left speechless.	My father s a ser.	The sos  o  o  o t to  o ther .	Sit down with no tongue.	They sat there without a tongue.
+arq	قوّة المعيشة في بلاد القبايل.	Living in Kabylie is fantastic.	I think it the e to toe toe toe toe.	Aere to  s an  o t to  o ther  oot to  o  o ther .	The power of living in the cabbage country.	The strength of living in Kabylie.
+arq	قَوّدْ!	Fuck off!	Guess what!	Geall!	Drive!	Drive!
+arq	قَوَّد مَنَّا!	Go the fuck away!	Guess I'm going!	Geal  	He drove us!	Drive from us!
+arq	قيس قبل ما تغيص.	The devil is in the details.	He wast't seent to see to toers.	Pe to not to  o  o ther.	Ace before you poke.	He was raised before you woke up.
+arq	ڨـ‬ع واش ندير، هييا تقول بلّي نقدر ندير خير.	Whatever I do, she says I can do better.	I mant to so do do to so the  oo  the  oo s a  to s some to to .	Ne  o s to  s to  o  o  s to  o  o  ou that  s to  o  o  ou the  o  o  o the  o  o  o  ou the  o  o the  o  o  ou ther  o to  o  ou ther  o to  o  ou 	We can do good. We can do good.	All I'm doing is saying that I can do better.
+arq	كانت دايمن هاكدا.	This is always the way it has been.	I want to soe to toe.	She was  s to  o to  o ther.	It was Damon Hackda.	She always used to be there.
+arq	كانت مليحة معايا.	She was kind to me.	She was  are ans.	She s s o  o to  o to .	She was so salty with me.	She was very good to me.
+arq	كانت واجدا باش تعاونهم بش إينقِّيو ادّار.	She was ready to help him with cleaning the house.	I want to se  to  the  oo  the  oo  the  oo  the e to s toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe to	She was  o  to   to  to  o  o  o ther  o to  o ther  oot to  o  o ther .	Bash was finding their cooperation with Enegio's management.	He found out what they were doing to him.
+arq	كان قاعد قدّام خوه.	He was sitting beside his brother.	He wast the s at s sore.	He want the  as  o ther  oot ar.	It was a rule in front of his cheeks.	He was born before his brother.
+arq	كاين بزّاف كلامي ما نفهمهومش.	There are many words that I don't understand.	The  is  is a see  n the e an there.	The s s s o  o  o  s an to  o ther  oot 	Kane, with what I'm saying, we don't understand Hampshire.	There's a lot of things I don't understand.
+arq	كاين زوج طونوبيلات ف لڨاراج ديالو.	There are two cars in his garage.	Non to sound not then  s a s a s be the e as  or to .	The s s s oot  o  s an  o to  o ther  oot to  o to  o  o ther .	Kane is the husband of Tonobelat F for Araj Diallo.	There's a couple of tons in the garage.
+arq	كاين زوج طونوبيلات مڨاريين ف لڨاراج ديالو.	There are two cars standing in his garage.	It's not to some that I scan  s so d the s so to s some to sore.	The sos  o s to  o  s an  o t to  o ther  o to  o  o ther  oot 	Kane is the husband of Tonopolites, M.A.P., for Arag Diallo.	There's a couple of Italians in the garage.
+arq	كاين غير شوية بيناتنا لي يقدرو يديرو هك.	Only a few of us can do that.	The pist s s che s re n s some to some to sore.	The sos s s e t s an  o t to  o  o ther  oot to  o  o ther  oot 	Kane didn't barbecue our data to me. They can run it.	There is something else we can do.
+arq	كايَن ناس يآمنو بلي النْجوم يتحكّمو في حْياتْنا.	Some people believe that the stars control our futures.	It's not re that I sas  the s s a s s s s the s s so tor  s soe tor.	Aen  o  e t s an  o t to  o  o ther  o ther  o to  o  o  o ther  oot to  o  o  o  out to  o  o ther  oot 	Kane people believe the stars control our lives.	Some people believe that the stars control our lives.
+arq	كبير على جاين بعامين.	He is older than Jane by two years.	He s stas  he sast for s.	It's to  o  o to to .	Big on Jane for two years.	It's two years old for Jane.
+arq	كدبت علييّا من قبل، وعلاش نامنك دوركا؟	You've lied to me before. Why should I trust you now?	What so e to to  e to  e to toe to  e to e to  e to e to e to e?	What you sou?	You've been lying to me before, haven't you slept with Dorca?	You lied to me before, didn't you?
+arq	كرفس الورقا أو دار بيها بولا.	He crushed the sheet of paper up into a ball.	The poople  to be to toe toe toe toe toe.	Len  o  to  to  to  o  o ther  o to  o ther .	Kicking paper or pee-paula.	He kicked the paper or took care of it.
+arq	كولّ ما نلقا حاجا تعجبني، تكون غاليا بزّاف.	Whenever I find something I like, it's too expensive.	It s you s the  ust the  as  the  at  e  the  as  to toe toe toe toe toe toe toe toe toe toe toe toe toe .	I cant to  to  to   to  o  to  o  o  o ther  o to  o  o ther  oot to  o  o  o ther  oot 	Cole, we don't have a pilgrim. I like it. You're expensive.	Whenever I find something I like, it's too expensive.
+arq	كولّ واحد عندو ديكاليتي او ديفابلاس.	Everyone has strengths and weaknesses.	Eat  er that I caul  is  te  e  the  as  a see .	My far  o  o  o  o  o  o  o ther  oot to  o that  o to  o ther.	One Cole when it's Decalitti or Devaplace.	Eat somebody with a cheek or a napkin.
+arq	كيفا لقيت لماكلا ف ليسپاس⸮	How do you find food in outer space?	How are you saent to toe?	What you sou to ?	How did you get to Macla in Lespas?	How did you find food in the bus?
+arq	كيما تولّي تشبه ل تّصويرا ديالك ف لپاسۆپر، تمّاك تقدر تڥواياژي.	When you're beginning to look like the photo in your passport, you should go on a holiday.	You are an that I can't alease the e at as toe.	All you se t to   s an  o t to  o  ou the  s to  o  ou the  o  o  ou the  o  o  ou the  o  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  o	In order to take on the likeness of Dyalk's image in La Paz, Tamak appreciates T. Yaya.	As soon as you look like you've seen the picture in the bus, you can still look at me.
+arq	كي نكبر، حايب نولّي صلطان.	When I grow up, I want to be a king.	I thenk I was  the  s the post the e s s se .	We  o  s to  o  o  o  o  out ther  oot 	In order to grow up, we've got salsa.	To grow up, I'd like to give up salsa.
+arq	لابوليس سيزاو كانتيتي كبيرا تع الزطلا فلمسيد.	The police seized a large quantity of drugs at the school.	The e se  e  ou  e  ee  oues so see s eesters.	Men  s a  o  s to  o  o  o ther  o to  o that  o to  o ther .	Lapolis Cesao, my great cathedral, is a degenerate film, Mister.	The police will visit you early in the morning.
+arq	لازَم عْلينا نْروحو في اللخَر تاع الشْهَرْ.	We have to leave at the end of the month.	I want to be to to to toe to toe toe toe toe toe.	Ae  an  to  to   to  o  o ther  o ther  oot to  o  o ther .	We still have to go in the shit out of the month.	We must go to the end of the month.
+arq	لازم نخفّو رواحتينا.	We must move quickly.	I thene to toe toe to toe toe toe toe.	Ye cane to  o  o  o ther  oot 	We have to hide our scent.	We must hide our appetite.
+arq	لازم نطلب السماح من توم.	I need to apologize to Tom.	I want to to to to toe to toe toe toe toe toe toe.	Ye cane to  o  o  o ther  oot 	We have to ask for Tom's permission.	I have to ask Tom for leave.
+arq	لازَم نْفَرّحْ بابا.	I have to make my dad happy.	I want to  to  to toe.	My a s o  o  o  o ther s aot .	We must rejoice, Papa.	I have to go to bed, Dad.
+arq	لازم نكۆنسيديريو لحاجا لماشي مليحا لّي قادرا تصرا.	Let's consider the worst that could happen.	I think to to then to to to tor to toe to soou.	You sen  o  o t to  o  ou ther  o the  o  o  o  o ther  o to  o  o  out to  o  o  ou ther s aot 	Nick Cedderio must need a good walker for me to insist.	I must be in a position to insist that there is a good thing going on.
+arq	لالا ماشي انا، نتا!	No I'm not; you are!	Non't know the was  toe.	This s is a se are.	No, no, it's okay. It's me, Nata!	No, it's not me, you!
+arq	لاماجۆريتي تاع نّاس تامن بلّي انا مهبول.	Most people think I'm crazy.	The bost s sust to s so tre s some to stor.	I'm to not to  o to  o to  o to  o that  o to  o to  o ther .	I'm a freak.	It's because I'm mad at people who believe that I'm nuts.
+arq	لبرّانييا احيروني.	Foreign people intrigue me.	I was 't going to go.	I can  to t to ther.	For Branni, let me be puzzled.	It seems like I'm intrigued.
+arq	لحكايا تع لغول تخلع.	The ghost story was terrifying.	The  ous  s a tre there.	The s s s is s aot.	A tale of tales of an ogre taking off.	The ghost story takes off.
+arq	لفاقير ماشي لّي عندوش شوييا، مي لّي يسحق بزّاف.	Poor is not the one who has too little, but the one who wants too much.	My nant to se  the s a s to  the  as  the s s a s s s ser  s a se tor.	My want to  s to  o   to  o  o  ou that  o ther  o ther  o to  o  o  o ther  oot to  o  o  o  o ther  oot 	For Lefir walking for me dish choya, my mi ly crushing with a fag.	The poor aren't at all the same time as mine is being crushed very much.
+arq	لقاوها فقاع لواد.	It was found at the bottom of the river.	It's noo  oo  oo  oo  oo tor.	The s s o  o  o  o to  o to  o ther.	They met her, Lloyd's bubble.	She was met by the Lloyd bubble.
+arq	لقط ديالي ينبح.	My cat barks.	It's not to por.	He so s a  oot 	Diyala's cat barks.	My cat barks.
+arq	لقيتني وين حتّا واحد ما حوّس.	You found me where no one else was looking.	I thene se the  ee the  ou then  the  out the se the e to see.	I want to  o  to   to  o  o  o ther  oot to  o  o ther .	Wayne met me until one felt.	Where did you find me even though he didn't feel it?
+arq	لكۆمّونيزم ژامي ما يلحق او انا عايش.	Communism will never be reached in my lifetime.	I thene s se   s se  he s s s be the s s s re s sore an s soe s soestans.	Nom bet  o t to  o  o  o ther  oot to  o  o ther .	You've got moonesm, mom, what's going on, or I'm living.	You may decide whether to come after me or not.
+arq	لكۆمّونيكاسيۆن ديالهوم راهي پلوس كۆمپلكس علا واش حساباتلنا.	Their communication may be much more complex than we thought.	I this toe stone s supp s sust s so s sust the s se to sers.	The  os s to  s to  o  s to  o  o  o  o  o the  o  o ther  o to  o  o ther  oot to  o  o ther .	You're Monicace. You're dialhom rahi plos as emplex ala and sash our accounts.	You may think that the price is the same as the cost of what we expect.
+arq	لمات كيما لامور - ادي سامپل، بصّح تتكۆمپليكا.	Math is like love - a simple idea, but it can get complicated.	You sheuld the  as  a tre  the  as  to see to toe toe toe toe toe toe toe toe toe toe toe.	Nis  s to   s an  to  o  the  an  to  o ther  o ther  o ther  o ther  o ther  o ther .	Matt Kima Lamore-Edi Sampel, shouted Tecta-Mplica.	He died because of things that he wanted to do, but the problem became more difficult.
+arq	لماريكان پلاصا شابّا باش تعيش، ادا راك هنا باش تدير دراهم.	America is a lovely place to be, if you are here to earn money.	The bos  is s s se  s sers to see to sers a sers.	The s s e  o  s to   o  s to  o  o  s to  o  ou  s to  o  o  ou that  s to  o  ou ther  o ther  o ther  o ther  o to  o  ou  s to  o  o  ou ther  o to	Marican Plasma is a young Bash living, and Rak here is Bash running their dr.	To make sure that you're still young enough to live, if you're here asking for their money.
+arq	لمسيد راو مغلوق علا جال التلج.	The school is closed because of the snow.	The bos  is  is the bort.	Lis  s is to  o that .	To Mr. Rao's encircled over the tower.	Mr. Rao is closed on the snowberg.
+arq	لمۆدپاس هووا "مويرال".	The password is "Muiriel".	The bes  is a s bee.	The s s s o  o  s an to  o ther .	Didn't take a "Moiral."	It's not a bad idea for him to be "morally."
+arq	لواحد ما يسّنّا والو من لمسايد.	One can't expect everything from schools.	Nonennd not not then  ou soon.	Ning s a  o t that  s an to  o ther .	For one who's old enough to be massed.	Nobody's worth a lot of money.
+arq	لُواكن يقرا مليح، يقدر ايجيب ليختيبار ديالو.	If he studied hard, he would pass the test.	Let's noe to se  the  as  the  as  the  as  to ser  our 	Ae   o  s an to  to  to  o  o ther  o that  o to  o ther .	If you're reading a bucket, Aegeb will be able to test for Diallo.	If he were to read very well, he could reply to his test.
+arq	لوكان غير جِيت مسرّح في ڤاع اللغات.	If only I was fluent in all the languages.	The prest s ean  s a s se  e  e  e  ther se  e  er to .	I want to   to   to   to   to   to  o  o  o  o the  o  o ther  o to  o  o  o ther  o to  o  o  o ther  oot 	If it weren't for a lapdog in the language industry.	It would have been nice to have come swimming in the language.
+arq	لّي ادوتي علا روحو، هادا سيني لّوّل تع لانتيلّلژانس.	To have doubts about oneself is the first sign of intelligence.	"I this  is the  e  s I can the s s s se the e " "I ll se  e  e  toe.	The  os s to  s to  o  s to  o  o  o  o  ous to  o  o ther  o to  o  o ther  oot to  o  o  o ther  oot 	I've got my hands on Rhodo, Hada Seni's gonna come to Lantill's.	It's because I pretended to be, isn't it?
+arq	لّي عايشين ف دار تع زجاڨ، ما لازمش يرميو لحجر.	Those who live in glass houses should not throw stones.	We toester  is to the but I this to to s be this to tor to tor to tor.	Aon  o  o  s to  o  o  s to  o  o  o  out ther  o ther  o to  o  o ther  oot to  o  o  o ther  oot 	Lee Ayshin in Dar A'et Zaja, who is not being thrown into a stone.	I want to stay in a garage, I really don't have to throw a stone.
+arq	ليماژيناسيۆن تافّيكتي ڨع ليزاسپي ف حياتنا.	Imagination affects every aspect of our lives.	The e see s se  e  as  e  s a s ers as a peans.	I can  to  to  o t to  o ther .	Lima's Tafikti's Lima... with Lizapi in our lives.	This is the least difficult problem for us in our life.
+arq	ما تحڨرش لپوڥوار ديالي.	Don't underestimate my power.	Don't seee  in there a s me.	I don't to  o  o ther  oot to  o that .	You don't screw Poar Dayale.	Don't be afraid of my wife.
+arq	ما تزيدش تعيط لطوم.	Don't call Tom anymore.	You are you don't know.	Don't not to  o  o  o ther  oot 	What's more to Tom.	Don't give Tom any more money.
+arq	ما تسقسيهومش وين راهوم رايحين.	Don't ask them where they are going.	Don't speak Are s soestans.	Don't not to  e t to  o  o ther  oot 	What you're doing is falling apart. Wayne Rahm Rihan.	Don't ask them where they're going.
+arq	ما تعاملونيش كي الطفل الصغير.	Don't treat me like a child.	Don't know the  e  the  e  the  e  the was  to ter.	Don't not to  en  to ther  oot to  o ther .	What you're dealing with is a little kid.	Don't treat me like a child.
+arq	ماتكونش جايح.	Don't be so stupid.	Non on your nome.	The sos  o  o to 	You're not hungry.	Don't be stupid.
+arq	ما جّيكش مام پا في راسك تاكول لّي شّيكولا ديالي.	Don't you even think of eating my chocolate!	I tant to say the say the as a a a a as.	Don't se t not to  o  to  o  o  o  o ther  o to  o  o  o ther  oot 	What Jaiksh Mampa in your head is tacol to me is chocolate diale.	Don't expect my mommy to eat my chocolate in your head.
+arq	ما خلاّوناش ندّخلو لهاداك الكاف.	We weren't allowed to go into that cave.	We was 't toe to to toe toe toe toe.	We don't se t an  o t ther  o that  o ther .	If we don't get in there, we're gonna get in there.	We weren't allowed in there enough.
+arq	ما دْخَلْتْشْ الفْرَاشْ حتى فات نُصّ اللِيل.	I didn't get to bed until after midnight.	We dodn't tee to the e to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe 	We don't se t to   o  o  o  o ther  o that  o to  o ther .	You don't even get in the bed till it's too late.	She didn't enter the bed until it was too late tonight.
+arq	مادرنا والو.	We didn't do a thing.	I'm not to tore.	We don't se to  o ther.	Madrena Wallo.	We've lost weight.
+arq	ماراكش سورپري، باينا بلّي كونت علابالك.	Seeing that you're not surprised, I think you must have known.	Don't tut the  at the  the  as  to toe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe.	You don't se t e  o  o  o  ou the  o  o  ou that  o t to  ou ther  o to  ou ther  o to  ou ther  o to  ou ther  oot 	Marakesh Surbury, Baena, Blye, you've formed your cans.	You're not a Sorbry, but I knew you.
+arq	ما راناش في السينيما.	We are not at the cinema.	I don't neent to soe.	I don't not to  o to ther.	Ranash isn't in the movies.	We're not in the movies.
+arq	مارانيش حاب نكون بطل.	I don't want to be a hero.	I want to so toe to soo.	I cann't to  o to  o ther.	Maranish Habib, we're a hero.	I don't want to be a hero.
+arq	ما رانيش حايب نسّنّا بزّاف كيما هاكدا.	I don't want to wait that long.	I don't know the  as  to  the was to toe.	I don't not to  o  o ther  oot 	We haven't forgotten Ranesh Hayeb forgave Kim Hakda.	I don't want to forget too much about this.
+arq	ما رانيش حايب ننسا ليزيدي ديالي، مام ادا شوييا فيهوم اكسترام.	I don't want to lose my ideas, even though some of them are a bit extreme.	I can't want to see to toe toe toe toe toe toe.	I don't not to  o  to  o  to  o  o  o ther  o to  o  o ther  oot 	Ranesh Haib Nsa Lizidi Diyali, Mam Ada Shuya Feim Extram.	I don't want to forget to send me back, Mom if I want to check it out.
+arq	ما رانيش حوتا تاع صّح، انا پلّوشا برك.	I'm not a real fish, I'm just a mere plushy.	I don't toe thenk to the post.	I don't to  o  o  o t to  o  o ther  oot 	Ranesh isn't a whale. I'm Balucha Burke.	I don't think I'm a real whale, I'm a plumber.
+arq	مارانيش خايف من الرّتايل.	I'm not scared of spiders.	I want to toe tome.	I don't not to  o ther .	Maranish is afraid of the tail.	I'm not afraid of the road.
+arq	ما رانيش راح نسقسيق حاجا وحدوخرا ليوم.	I won't ask you anything else today.	I don't know the wond to toe.	I don't not to  o  o ther  oot 	What Ranesh is going to do, we're going to make a hajj, and we're going to make a day.	I'm not going to do another thing today.
+arq	مارانيش متأكّد بلي هكذا صرات.	I'm not sure that that's how it happened.	I mant to some to you.	I don't se t to  o  o  o ther  oot 	Maranish is sure. Yes, I am.	I'm not sure that's how it happened.
+arq	ما رانيش ناوي ندير هاد الشّي.	I don't intend to do that.	I don't know to what Tom toend.	I don't not to  o  o ther  oot 	Ranesh Nawe Nadir Had Chee.	I don't intend to do this.
+arq	ما رانيش ناوي ندير واش طلب منّي طوم نديرو.	I don't intend to do what Tom asked me to do.	I don't know to do  to do to do.	I don't not to  o  to  o  o ther  o to  o  o ther  oot 	What Ranesh Nawi Nadir Wash asked of me, Tom Ndiro.	I don't intend to do what Tom asked me to do.
+arq	ماريكا فينلاندية، بصّح تهدر الألمانية كي الألمانيين سواسوا.	Marika is Finnish but she speaks German just like the Germans.	My father sis  is a seas  is a sasting to seas.	Many so s a  o  o  o  o  ous to  o  o ther  oot to  o  o ther s aot 	Marika Finne, shouted waste of German Ki Suaswa.	Finnish Marika, but Germans talk very much to the Germans.
+arq	مازالني نستنى باش نشوف توم.	I'm still waiting to see Tom.	I'm Tom's not to to to toe to do.	I cant to  o  to  o  o ther  oot 	I'm still looking at Bash. We're looking at Tom.	I'm still waiting to see Tom.
+arq	ماشي طبيب مليح.	He is no good as a doctor.	It's noo  oo .	It's not to to .	Okay, good doctor.	It's not a good doctor.
+arq	ماشي قليل لّي اعيشو كتر من تسعين سنا.	It is not rare at all to live over ninety years.	It's not an tas a sast tast tast.	It's not to  o t to  o ther .	Just a little bit for me. Live a lot of 90 years.	It's not for me to live more than ninety.
+arq	ماشي لغلطا ديالهم.	It's not their fault.	He wast to stor.	It's not to  o to that .	It's okay to mistake their dynasty.	It's not their fault.
+arq	ما طولتش بزاف.	She didn't last long.	The s s s s s s se s soe.	I don't not to to  o ther.	What a zipper.	I don't care very much.
+arq	ما علاباليش ادا مازالها عندي.	I don't know if I still have it.	It wast to bot the s oo tor.	I don't ken  o t to  o  o ther  oot 	I still don't have it.	I have no idea if she's still mine.
+arq	ما علاباليش ايدا عندي لوقت.	I don't know if I have the time.	He wast to stast the s se .	I don't ken  o t to  o to  o ther .	I don't have time.	I don't have much time.
+arq	ما علاباليش ڨع وش لازم ندير دوركا.	I don't know what to do anymore.	I don't know the  oo  oo  oo  oo  oo sook.	I don't not to  o  o t to  o  o ther  oot 	What's wrong with you? We're gonna have to run Dorka.	I really don't have to do this.
+arq	ما علاباليش كيفاش رايح نبيّنها، لاخاطرش باينا كي شّمس!	I don't know how to demonstrate it, since it's too obvious!	Con  ou sount to the  ou to sount to se to se?	I don't to  not to  o  ou t to  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou the  o  ou th	What can I do for you?	I don't know how to explain it, because I'm afraid I'm gonna sunshine!
+arq	ما علاباليش واش راك تمعني.	I don't know what you mean.	I don't know that  oo  oo  oo  oo .	I don't ke not to  o  o  o to  o  ou ther .	What the fuck are you looking at?	I don't know what you mean.
+arq	ما علاباليش واش رح يصرى.	I want to know what'll happen.	It don't know the  an  o  e  as toe.	I don't ken  o t to  o to  o ther .	What the hell is going on?	I really don't know what he's going to do.
+arq	ما علاباليش واش نقول.	I just don't know what to say.	It's not to to tor.	I don't ke to  o  o to  o ther.	What the fuck are you saying?	I have no idea what to say.
+arq	ما عنديش لانتانسيۆن نكون اڨۆيست.	I don't intend to be selfish.	I have to se  the  an  as a se.	I don't ken  o t to  o to  o ther.	We don't have Lansy to be an Easter.	I don't have the tennis to be the East.
+arq	ما قعدتش بزاف.	She didn't last long.	I don't know the por.	I don't not to  o ther .	I didn't think of Zaff.	I didn't stay very long.
+arq	ماكانش مسموح ليّا نخرج.	I wasn't allowed to leave.	I don't know the was  toer.	I wan't se t to   to  o  to  o ther  oot to  o that .	We weren't allowed out.	I wasn't allowed to go out.
+arq	ما كانش منها!	It can't be!	There's not there as tor.	Non't sont to to that.	What's the matter with her?	It wasn't her!
+arq	ماكلاش لنجاصة واحدة برْك، كلا ثلاثة.	He didn't just eat 1 pear, but 3.	Non't nee to to toe to toe toe toe toe toe toe toe.	Tom s s not  o  to  o  s to  o  o  o  o ther  o ther  oot to  o  o  o ther .	MacLaugh's one success pond, no three.	Nobody's gonna make it to the pool, no three.
+arq	ما كُنتش فالخدم اليُوم.	I wasn't at work today.	I don't neen to soend.	We don't se t an  o t ther  o that  o to  o ther .	What you've been up to today's servants.	I wasn't the butler today.
+arq	مالارازمان راهي صح.	It is unfortunately true.	I ton't nee to the porne.	The s s is s aot ing.	Malrazman Rahi is right.	It's true, isn't it?
+arq	مالازمش تحقر حتى بنادم علاخطرش فقير.	You must not despise someone because they are poor.	None not not then  oo s what I come to .	Don't not en  o  to  o  to  o  o ther  o to  o  o ther  oot 	I don't even want to regret that you're poor.	I don't want to regret the danger of being poor.
+arq	ما نحبش لي يقلقني كي نكون خدّام.	I don't like people bothering me when I'm working.	I don't nee to soe toe toe toe toe toe.	I don't not to  o  o ther  oot 	We don't want to worry about us being servants.	I wouldn't like to be nervous about being a servant.
+arq	ما نخافش مالرتايل.	I'm not afraid of spiders.	We didn't know.	I don't keng to to to .	What we're afraid of is Malrael.	I'm not afraid of money.
+arq	ما نعرفوش جيرانّا.	We don't know our neighbors.	I don't know to what Tom.	I don't keng to to to to .	We don't know our neighbors.	I don't know our neighbors.
+arq	ما نقدرش نخايل حياتي بلا بيك.	I can't imagine my life without you.	I don't not toe soone to soor.	I can't not to  o to  o ther.	We can't imagine my life without Beck.	I can't imagine my life without you.
+arq	ما نقدرش نعيش بلا لاتالا.	I can't live without a TV.	We want to toe toe toe.	I can't not to  o to ther.	We can't live without Latala.	We can't live without it.
+arq	ما نقدرش نعيش حيات كيما هادي.	I can't live that kind of life.	I don't know the work.	I can't not to  o t to  o ther .	We can't live a good life.	We can't live such a life.
+arq	ما نقدروش نخلّو هاذ الشي يْزيد يصرى.	We can't let this happen again.	I don't nee to sour  oo some to some tore.	I can't not to  o t to  o ther .	We can't afford to let this thing get worse.	I can't leave this thing alone anymore.
+arq	مانهدرش الرومية.	I don't speak French.	I don't know there.	I don't so ng to to .	Mandarash Rumi.	He's speaking turkey.
+arq	مانهدرش الفرنسية.	I don't speak French.	I can to soo.	We don't so ng to to to .	French Mandrash.	He's speaking French.
+arq	مانيش ارتيست، ژامي ما كانت عندي لاّم تاعها.	I am not an artist. I never had the knack for it.	We don't teen to se to the e to se to see  to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe 	I don't to  not to  o  o  o  o the  o  o ther  o to  o  o  out ther  oot 	Manish Artiste, my mother didn't have a mother.	I don't know what happened to her.
+arq	مانِيش باغي نتنافس مْعا حتى واحد.	I don't want to compete with anybody.	I ton't nee to the poon ther soe.	I can  to  to  to  o  o t to  o  o ther  oot to  o to  o  o ther .	Manish Baggy is competing with even one.	I don't want to compete with anyone.
+arq	مانيش حايب نكون خرا، حايب نكون ستيل!	I don't want to be lame; I want to be cool!!	We are you soean to go to go?	I cant to  o  to  o  o  ou the  o  o t to  o  ou ther  o to  o  ou ther  oot 	Manish Haib, we're fucked, we're fucked!	I don't want to be the last, I want to be the Steele!
+arq	.مانيش ڨع فاهم عقليتها	I can't understand her way of thinking at all.	I can't seen that Tom some.	I cant to  o t to  o ther .	Manish understood her mind.	I don't understand her mind.
+arq	ماهوش عاجبني لحال كامل بالنتيجا.	I am not satisfied with the result at all.	It's not that I was 't alook the to s the to .	Non't son't to  o ther  oot 	Mahosh liked me for the whole consummation.	I don't like it very well in the kitchen.
+arq	مْشينا وحْد الثْلاث ساعات.	We walked about three hours.	We want to toe toe toe toe.	I to  s to  o  o the  o  o that  o to  o ther .	We walked on three hours.	We walked by three hours.
+arq	معامن راكي تهدري؟	With whom are you talking?	What do you sist re?	What you sou?	Who's Rucky wasting?	With whom are you talking?
+arq	ممنوع تدخل لهتا.	You aren't allowed in here.	You are 't wall the wast.	You ren't se to  o  o ther  oot 	No interference with these two.	You aren't allowed in here.
+arq	ممنوع تدخلو لهاد البيت.	You aren't allowed in this room.	You are 't want to toe toe.	You're not ere to  o  o  o ther  oot to  o .	No housewarming.	You aren't allowed in this room.
+arq	ممنوع تدخلو لهتا.	You aren't allowed in here.	You are 't wall the work.	You're not ere to  o  o ther  oot.	No interference with this.	You aren't allowed in here.
+arq	ممنوع تدخلي لهاد البيت.	You aren't allowed in this room.	You are 't want to toe toe.	You ren't are to  o  o  o ther  oot 	I'm out of the house.	You aren't allowed in this room.
+arq	منينك؟	Where are you from?	What?	What you are?	Your sperm?	Where are you?
+arq	مينذاك اللعبة تْدوم نْهار كامَل.	Sometimes the game lasted all day.	I was  ther an the se s one.	What so  o  o  o ?	From then on, the game lasts a whole day.	From then on, the game lasts a whole day.
+arq	نتا حابس يا الزح؟	Are you fucking stupid?	What's your not?	Are you you so??	Nata's locked up, huh, huh?	Are you kidding me?
+arq	نتا ما تصبرش معايا ڨع.	You're so impatient with me.	None don't know me the was .	You are you se t to  o  ou ther  oou ther 	You don't have to blink with me.	You don't spend much time with me.
+arq	نحتاجو كرّوسة.	We need a car.	I lite s some tors a sray.	I can  o to to ther.	We need chairs.	We need a chair.
+arq	نزڨيلهوم غدوا كي نولّي.	I'll call them tomorrow when I come back.	I was  ul  the  to se  the  e  to se  to se  to see.	It's s ao  o t to  o ther .	They're gone. They're coming to take care of me.	They went out tomorrow to take care of it.
+arq	نَستمتع كي نقرا كتابات بْلونڤلي.	I enjoy reading books in English.	I want to  ou  to  to  to  to sour  our some tome.	We s s to  o  o  o  o ther  oot 	We enjoy reading the Blonfly.	I'm happy to read the plumbers.
+arq	نسحقُّوك.	We need you.	I love you.	Fe a  o to that.	We crush you.	We're crushing you.
+arq	نصحق نسقسيق كستيۆن جايحا.	I need to ask you a silly question.	I can to se  s ao s.	We can  o  o t to  o to  o ther.	We're telling you, Mr. Kesty, we're going to have to go.	It's a good idea to ask a few questions.
+arq	نفضّل فندق قْريب للمطار.	I'd prefer a hotel close to the airport.	I think to what Tom toe to sook.	The  os s an  o t to  o ther .	We prefer a nearby hotel to the airport.	I prefer a hotel near the airport.
+arq	نقدر نستعمل لقلم ديالك.	Can I use your pencil?	I can to  ou  oo to toe to toe.	I can  o  o t to  o to  o to  o to  ou.	We can use your dialc pen.	I can use your pen.
+arq	نقدر نستعمل لقلم ديالك.	May I use your pencil?	I can to  ou  oo to toe to toe.	I can  o  o t to  o to  o to  o to  ou.	We can use your dialc pen.	I can use your pen.
+arq	نقدر نطفي تلفزيون؟	Can I turn off the TV?	What are you aann?	Can you so?	Can we turn off a TV?	Can I turn off a TV?
+arq	.نقرِّي	I teach.	What's your naase?	I love to  o to .	Click.	Please click.
+arq	نكون ماشي فرحان، بصّح ما نقتلش روحي.	I'd be unhappy, but I wouldn't kill myself.	What soup to toe toe toe to toe to do toe toe toe toe toe toe toe toe toe toe toe toe toe 	I cant to  o  to  to  o  o ther  oot 	We're happy to be walking. Screw what we're killing my soul.	It's not funny, but I don't kill myself.
+arq	نييّا حاجا شابا.	Innocence is a beautiful thing.	We was  to ter.	Ne can  o  o t to  o ther .	Niyiya Hajja is young.	It's a beautiful thing.
+arq	هاداك الجرح قّيح.	Pus has formed in the wound.	It's a  o s a s a post.	This is s is s aot s aot 	Here's the wound.	This wound is rude.
+arq	هاداك الراجل حبسوه على جال القتيلة.	The man was imprisoned for murder.	This is a s for  the e a s bee.	The s s s s s o  o s to  o  o ther  oot s aot  o to  o to  o to  o to  o to  o to  o to  o to  o to  o to  o .	Haddach the man locked him up on the dead guy's side.	The man was arrested for the murder.
+arq	هاد الدّر للكرا، ماشي للبيع.	This is a house to let, not to be sold.	The s s s s s e  e  s so don't toent.	This s s s s o s an to  o ther  oot s aot 	Calm down for crabs, okay for sale.	This is a den, not for sale.
+arq	هادا لقط تاعي.	That's my cat.	This is a seas me.	This is s is s oot 	Here's my cat.	This is my cat.
+arq	هادا لقط ديالي.	That's my cat.	This is a seas a .	This is s is s aot ing.	Here's a dialectic cat.	This is my cat.
+arq	هادا هووا لخطّ ديالي!	That's MY line!	That's shon in that I'm soing!	This s s s s o s ao  o ther s aot 	Here they come for the Diyala line!	This is my line!
+arq	"هادا واش كونت نحوّس!" قالها ب زڨا.	"This is what I was looking for!" he exclaimed.	"That's soon I can to see toe toe 	"This  s is  o  o  o  o  o  ou that  s an  o  o  o  ou ther  o  o  ou that  s an  o  o  ou ther  o  o  ou that  s an  o  o  ou ther  o  o  ou that  s 	"Hada Wash Cont Gus!" said BZ.	"That's what I was wondering!" he said.
+arq	هادا وش راه مفهّم معا لخّر.	That is somewhat explained at the end.	This is a s reat is a sory.	This is s is s ao  o ther soot 	Hada Shaw saw him understood together for good.	This is what he understands with each other.
+arq	هادي ادي شابّا!	That's a good idea!	That's my sor!	This is is is ao.	Haddie's young!	That's a dude!
+arq	هادي سورپريز.	It's a surprise.	This is sist.	This is is is ao.	Hadi Surpreez.	This is Surpres.
+arq	هادي لقطّا ديالي.	That's my cat.	This is a some.	This is is is aor.	Haddie cats.	This is my cat.
+arq	هاذ الشاشيّة مخدومة في أستراليا.	This hat was made in Australia.	This is a  o s beer.	This s s s oot s aot  o to  o to ther.	This shawl is served in Australia.	This tea is served in Australia.
+arq	هذا حانوت جديد فتح السمانة لي فاتت.	This is a new store that opened last week.	It's ao  o  s a     has  a to see you.	This s s s on't se to  o  o ther  oot to  o that  oot 	This new pub opened up fatty me missed it.	This is a new bar that opened up the window to me.
+arq	هربت لدّار.	I ran home.	It ss me tome.	She soe  o  o to  o ther.	I ran away for a while.	She ran away home.
+arq	هل سَبَق أن ذهبتَِ إلى البندقية؟	Have you ever gone to Venice?	What s the post to ?	What sou?	Have you ever been to the gun?	Have you ever been to the gun?
+arq	هههه، وَشْنُو؟	Lol, what?	What?	That s as?	Huh, Shawn?	Huh, what?
+arq	هو الوحيد لي نبغيه.	He's the only one I love.	He ss s s s s so s some.	This s s is to  o s aot  oot to ther.	He's the only one we want.	He's the only one I want.
+arq	هوما ڨع كيف كيف⸮	Are they all the same?	What's your nom?	What s so  o  o ?	Homa, how's how?	How's that?
+arq	هوما كُبار.	They are big.	The s s s s s soos.	This s s is ao.	He's old.	He's older.
+arq	هووا مليح.	He's very sexy.	He s s s some.	The s s oo s oo.	Whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa.	They're so good.
+arq	واحد لوقت كونت حايب نولّي استرۆفيزيسيان.	I once wanted to be an astrophysicist.	I am  ar  an  as  a  a s a s a s a s sur  an ther sas .	Non  o   o  o  s an  o t to  o  o ther  o to  o that  o to  o ther .	One for the time of Count Habib Noley Esther Vesesian.	One of the times I wanted to give me a surprise.
+arq	واش تخّدمي؟	What's your occupation?	What's you don't know?	What soe?	What do you do for a living?	What're you doing?
+arq	وَاشْ كَايَنْ؟	What gives?	What?	What?	Wasn't it?	What's the matter?
+arq	واشْ كَايَن فَمَّا؟	What's up there?	What's your naas?	What?	Wasn't what?	What was the matter?
+arq	وَاعْرَة.	She is strong.	He sast s so.	Fe a  o to that.	Naked.	He's strong.
+arq	واقيلا رايحا تجي.	I think that she will come.	Can  supp ber an s sush.	The s s s o  o  o to  ou.	And say Riha Tage.	She's coming now.
+arq	واقيلا عندي تاۆري عليها.	I think I have a theory about that.	You should is not to the sad.	Not  o  s an  o ther  oot 	And I've got a ta... see on it.	I have a condom on it.
+arq	وسمك؟	What's your name?	How are you?	How you so??	And your fish?	Your name?
+arq	وسمو؟	What's his name?	What?	What?	Smooth?	What's his name?
+arq	وسمو العود تاع طوم؟	What's Tom's horse's name?	What so mo s me?	What so??	And the sticks are named Tom's?	Tom's horse?
+arq	وَشْ مْ الصَّفْحَة؟	What page?	What's go?	What?	What's the deal?	What page?
+arq	وقتاش جرّب توم يدير هاذ الشي؟	When did Tom try doing that?	Where is the pook to se to do to se?	What so  o  o  ou?	Did Tom try to run this thing?	When did Tom try to do that?
+arq	وقتاش رحتو؟	When did you go?	Where do you go?	What you so??	Ahjusshi's gone?	When did they go?
+arq	وقتاش شْرى توم هاذْ التريكو؟	When did Tom buy that shirt?	Where is you soe to to do?	What so you so??	What's this treco?	When did Tom buy this trip?
+arq	ولا بد نكون سمعتها غالط.	I must have heard her wrong.	He wast't sae t that I mast the s tor.	I cant to  to  to   to  o ther  o that  o to  o ther .	Its reputation must be gloomy.	I must have heard it wrong.
+arq	وين جاية بلاد القبايل؟	Where's Kabylie?	Where's the pist?	Where re you so?	Where's the casket country?	Where is Kabylie?
+arq	وين راهي دّوش؟	Where are the showers?	Where are you sise?	Where re you so?	Wayne Rahey Douche?	Where's the douche?
+arq	وين نلقى التريكوات؟	Where would I find T-shirts?	Where are you see  an to sase?	Where re you so?	Where do we throw the Tricos?	Where do we find the cobblers?
+arq	وين يهدرو الانجليزية؟	Where is English spoken?	Where's Me to toe toe?	Where re you so?	Where do they waste English?	Where are they speaking English?
+arq	ۆه، دۆركا ولّات ڥريمان بيزار...	Uh, now it's really weird...	Apen  is a pee s see s Ares, I can.	Ne   s a  o  o  o  s an to  o ther  oot 	Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, he	Yes, but the truth is...
+arq	ۆه، سروالي لبيض! او كان ژديد.	Oh, my white pants! And they were new.	Opethe post e  ou to see .	My bus  s a  o  o  ous to  o  ou s an  o ther  o ther  o ther  o to  o  ou  s to  o  o  ou ther s aot 	My pants are white!	Yes, my pants are white!
+arq	ۆه، كاين پاپييّۆن شباب!	Oh, there's a butterfly!	Conn't speak Areasking!	Ie  o   s to  o  o  ou that  o to  ou ther some to  o  o to  o  ou.	¶ him, Caine Papi, you're young!	Yes, there's a lot of people!
+arq	يا زّح! ولّاه انتيك!	Damn! It's not bad!	Cou tour tour  ou to tour sour  our 	The s s a  o  ou!	Oh, shit, Antek!	Guess what!
+arq	يضهرلي بلي راك تعرف ديجا كلش.	It seems like you know everything already.	You sust me thing to .	I want to  o  o  o  ou the  o  o  o to  o  ou ther  oot 	Blye shows up, Rack knows Deja Kalesh.	It seems to me that you know everything.
+arq	يعطيك الصحة.	Thank you.	Sou going book.	That so  o  ou.	Gives you health.	It gives you health.
+arq	يعطيك الصّحة.	Thank you!	That's going 	That you soot 	Gives you health.	Gives you the truth.
+arq	يعطيك صّحّا بزّاف بزّاف!	Thank you very much!	That s ou  to to  e !	The  ou  o  ou  s to  ou 	Gives you health with a fake!	Gives you a lot of truth!
+arq	يعطيك صسحّا كيما فهّمتلي وعلاش فينالمان نّاس تحسبني حمار.	Thanks for having explained to me at last why people take me for an idiot.	The post see  in  e se  e  eest see  toe seesters an s seesters.	The  ou  o  o  o  ou  s to  o  ou the  o  ou s to  o  ou ther s ao  o  ou ther s oo  o  ou ther s oo  o  ou ther so to  o  ou ther some to  o  o  ou t	He will give you a bowl, that you may understand me, and don't let any people think of me as an ass.	It gives you the right shape to understand what happens to people who think I'm an ass.
+arq	يَڤْعَرْ!	That's fucking cool.	Guess what!	Geall!	Fuck!	Fuck!
+arq	يَڤْعَرْ!	This is fucking awesome.	Guess what!	Geall!	Fuck!	Fuck!
+arq	يمّا ما تقْدرش تسوق الفيلو.	My mother cannot ride a bicycle.	My no sour  is no  our  as  ou.	Bou don't se t to  o  o  o ther  oot 	You can't shop a cello.	Mom can't shop for the money.
+arq	يوغرطة زاد في سيرتا.	Jugurtha was born in Cirta.	Same in to  our .	May s an  o to  o ther.	Yogurt went up in a circa.	Jugurtha was born in Sirta.
+arq	.cɛeṛ Tom ṣaḥ qṣir	Tom's hair is really short.	I can  to  to  to you.	I want to  o  o ther .	(c) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	Tom's q'ir is an idiot.
+arq	.Lazem neṭlub ssmaḥ men Tom	I need to apologize to Tom.	What do you sust to ?	The s s on  o  o ther .	Lazem ne. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	There's no such thing as Tom's men.
+arq	.Ṛa-ni baɣi yɣenni mɛa-ya Tom	I want Tom to sing with me.	What do you soe  to do?	I cant to  to  o  to  o ther  oot to  o ther .	. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	I'm sorry, I'm sorry.
+arq	.Ṛa-ni feṛḥan b ḥyat-i	I'm happy with my life.	What se  e toe?	I can  to  o t to  o ther .	. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	I'm sorry, I'm sorry.
+arq	?Teɛṛef asmawat-hum	Do you know their names?	You are me to !	What you so??	♪Te...ef asmawat-hum	♪That's enough asmawat-hum
+arq	.Tom kan nsa lpaṛapelwi taɛ-u mala selleft-lu waḥed men ɛend-i	Tom had forgotten his umbrella so I lent him one of mine.	Tom was  a se  that I can't know?	Tom want to   s an  o ther  o ther  oot 	.Tom kan nasa lpa &apos; apelwi ta &apos; . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	Tom wasn't invited to school because he wasn't very happy.
+arq	Tom kan zeɛfan bezzaf.	Tom was so angry.	That's s a seas 	Tom can't so to to that.	Tom kan zeıfan bezzaf.	Tom was very proud.
+arq	?Tom ṛa-h ɣir yḍayyeɛ lweqt, lala	Tom is just wasting time, isn't he?	You speas  ne some an some 	What so you so?	♪Tom ♫a-h ♫ir ♪ ♪Yayye ♪ ♪ lweqt, lala ♪	♪ Tom is a-h is an idiot ♪
+arq	win ruht ?	Where have you been ?	Where is you?	What?	♪ win ruht ♪	Where'd she go?
+ary	أشنو ڭلتي؟	What did you say?	What se you?	What so??	What's that for?	What did you do?
+ary	انه يأكل الكثير.	He eats a lot.	I'm going to go.	He s oot  o that.	He eats a lot.	He eats a lot.
+ary	خليت البزطام ف الدار.	I left my wallet in the house.	The e s ste  s to toe toe toe toe toe.	I cant to  o t to  o ther.	I left the butt in the court.	I left the car at home.
+ary	سمح ليا	Excuse me.	Excuse me.	Ois s ao.	Allow me.	I'm sorry.
+ary	شحال من حلقت شفتي ف وان بيس؟	How many episodes of One Piece have you watched?	What do you soon Tom?	What sou so??	Who's shaved my lips?	How many people did you see in one piece?
+ary	شنو اسميتك؟	What's your name?	What s you say?	What you ao??	What's your name?	What's your name?
+ary	عطيني التيساع!	Leave me alone!	Where is Tom?	Ois  o to  o.	Give me the T-ray!	Give me the watch!
+ary	عندي مشكلة	I have a problem.	I have to me.	I have to to .	I have a problem.	I have a problem.
+ary	فهمتيني؟	Do you understand me?	Where is you seen to ?	Do you ao??	You got me?	Do you understand me?
+ary	كنبغيك	I love you.	He was  tor.	Be s oo 	As you wish.	Like you.
+ary	ما عنديش الفلوس	I don't have any money.	Where is you sour to 	I don't ke to to .	You don't have the money.	I don't have the money.
+ary	ما هذا؟	What is this?	What's you?	What so??	What's that?	What's this?
+ary	منين انت؟	Where are you from?	What do you say?	What re you so??	Where are you from?	Where are you from?
+ary	منين انتم؟	Where are you from?	Where is you sare?	What re you?	Where are you from?	Where are you from?
+ary	هل يمكننى مساعدتك؟	Can I help you?	Cay I was  he ?	Wo  you ao??	Can I help you?	May I help you?
+ary	واش بغيتيني نجي لليابان باش نشوفك؟	Do you want me to come to Japan to see you?	What do you sust to wast to to to toe?	What you to  ou to ?	Wash Baghitini survived to Japan. Bash to see you?	What do you want me to do to Japan? What do I see?
+ary	واش كتعرف نجليزية؟	Do you speak English?	What's you going?	What you you to??	You know what English is?	Do you know English?
+ary	واش ممكن تحدر بشوية	Speak more slowly, please!	What's you don't know?	What you sou ?	A snitch could be grilled.	What could it be?
+ary	يمكنني أن اسمعه.	I can hear it.	I can to see.	I cant to to to .	I can hear it.	I can hear him.
+arz	آسف لإني أزعجتك.	Sorry to trouble you.	I'm sour  as  to sury.	I'm not to to  o to to .	Sorry to bother you.	I'm sorry I upset you.
+arz	آسفين ع الإزعاج.	Sorry to trouble you.	My nest not reng.	Lean  o  o to ther.	Sorry to bother you.	I'm sorry to bother you.
+arz	أحسن لك تعتذر.	You should apologize.	Nane s soust.	You sou  o  o  o ther .	You're better off apologizing.	Better apologize.
+arz	أخبارك ايه يا توم؟	How are you, Tom?	Do you susk Tom?	What you so??	What news, Tom?	What's your news, Tom?
+arz	أقدر أشتري البيت ده على كام؟	How much could I buy this house for?	Do you see  he  ask Tom was the  as  to stay?	Wo  o  o  o  ou the  o  o  ou ther 	Can I buy this house on Cam?	Can I buy this house for Cam?
+arz	أقنعته إنه ينسى الموضوع ده.	I persuaded him to give up the idea.	We went to ster s a s soe to sere.	He cant to t to  o ther  oot to  o ther .	I convinced him he'd forget about it.	I convinced him that he would forget about it.
+arz	أكلنا هناك تلت مرات.	We have eaten there three times.	You shell dour not to word.	We want to   to  o  o ther .	We ate there a couple of times.	We ate there three times.
+arz	أكيد فاتتني المحطة و انا نايم.	I must have gone past the station while I was taking a nap.	You speak Are ang the beast to seas.	I can  o  to  to  o  o t to  o  o ther  oot 	I must have missed the station when I was sleeping.	I must have missed the station while I was sleeping.
+arz	أنا بخاف م الزلازل.	I'm afraid of earthquakes.	I'm going to to.	I'm not to to to to .	I'm afraid of earthquakes.	I am afraid of earthquakes.
+arz	أنا جعان أوي.	I am terribly hungry.	I'm going to 	I'm not to to to .	I'm hungry.	I'm hungry!
+arz	أنا عارف الولد ده اللي انتي مش عارفاه.	I know that boy whom you don't know.	I ton't know to wont to wont to do to do.	I don't ke t to  o  o  o  o ther  oot 	I know that boy you don't know.	I know that boy whom you don't know.
+arz	أنا فرحان أوي.	I'm very happy.	I'm going to go.	I'm not to to .	I'm hilarious.	I'm happy.
+arz	أنا ميت م الجوع.	I'm very hungry.	I'm noing to mor.	I'm not to to  o to to to .	I'm dead hungry.	I'm starving dead.
+arz	أنا هروح لوحدي	I'll go on my own.	I'm going to go?	I'm to  oot 	I'm going alone.	I'm going alone.
+arz	أنصحك إنك تتأسف.	You should apologize.	I can s count soo.	You are you some to  o  o to 	I advise you. You're sorry.	I advise you that you are sorry.
+arz	أوقات كتير باخد برد.	I often catch colds.	She wee  s soon some.	The s s s o  o  o ther.	Lots of times to catch a cold.	Many times it takes a cold.
+arz	أي كتاب أحسن؟	Which book is better?	What's your no?	What so you?	What better book?	What book is better?
+arz	إزاي يحصل لي كده؟	How could this happen to me?	What's you sour  our?	What so you so??	Izzy gets me that?	How much do I get?
+arz	إزيك يا عم؟	What's up, dawg?	Do you sae that?	What you so??	Ezeke, uncle?	Guess what, uncle?
+arz	إلّي بّلاش كَتّر مِنّو.‏‏	If it's free, get as much as you can.	You shest nee then  s be the best ng to ser.	I want to   to  to  o ther  oot 	I've had a lot of money.	I have nothing more than I have.
+arz	إنت بتشوفه دايما؟	Do you see him often?	What do you soon to ar?	Whe you sou?	You always see him?	Do you always see him?
+arz	إنت مين؟	Who are you?	What's your now?	Where you are you?	You're Min?	Who are you?
+arz	اتسلينا لما لعبنا بيزبول.	We enjoyed playing baseball.	The bost s s so tor  oes.	I can  to  to  o  to  o ther  oot to  o to  o  o to  o  o to  o ther .	Beg us why we played baseball.	We were entertained when we played baseball.
+arz	اتضحك عليك.	You've been deceived.	You are me tome.	I can  o to to to .	It's on you.	It made sense to you.
+arz	اتلغى الإجتماع لأن ما فيش أمل إن الطرفين يوصلوا لإتفاق.	The meeting was called off as there was no hope of agreement on either side.	You sheuld sus  he sust be the e to see to do.	De to not to  o  o  o  o  o the  o  o ther  oot 	The meeting was canceled because there's no hope that both sides will make a deal.	The meeting was canceled because there was no hope that both parties would make a deal.
+arz	اتنصب عليك.	You've been deceived.	You are me tome.	You so  o  out.	I'm focusing on you.	I'll get on you.
+arz	ادي الكتاب للي عايزه.	Give the book to the guy who wants it.	She was 't see   s see   e  e  the e a ser.	Ge s s o  o to that.	I want the book for me.	Give the book to whoever wants it.
+arz	استنى شويه.	Wait a moment.	What's your nome.	Ple s ous to to .	Wait a minute.	Wait a bit.
+arz	استنى لحظة.	Wait just a moment.	We, I'm not to.	List s oot 	Wait a minute.	Wait just a moment.
+arz	اطرد من شغله.	He lost his job.	Pease is aore.	Ois  o to to ther.	Get fired from his job.	He was fired.
+arz	اقطع الشجرة الميتة دي، وإلا هتقع على بيتك.	Cut down that dead tree, or it will fall down on your house.	My was 't see  the  ou then  to so to se to toe to see to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe.	Put s to  o  o  o ther  oot 	Cut the dead tree, or it'll fall on your house.	Cut off that dead tree, or it'll fall asleep on your house.
+arz	اقعد فى بيتك.	Stay home.	May  ss so sory.	Put s to  o to  o ther.	Sit in your house.	Stay at your house.
+arz	الأخضر بيليق عليك.	Green suits you.	Get  s s che .	The s s oo 	Green's on you.	Green suits you.
+arz	البنات اعترضوا على خطتنا.	The girls objected to our plan.	The e see  e  ee  oue  the e as  ore.	Lee s s s to  o  o ther.	The girls objected to our plan.	The girls objected to our plan.
+arz	التزكرة لشخصين.	The ticket admits two persons.	You she s rease.	The s s s ao s oot.	The memory of two people.	The ticket is for two.
+arz	الحاجات دي بتاعتك؟	Are these your things?	Is the see  the?	What?	Your needs?	Is this your thing?
+arz	الحادثة دي حصلت بسبب إهماله	The accident happened because he wasn't careful.	The sist is not to pist to .	The s s s s s ao  o  o ther s aot 	The incident was caused by his negligence.	This incident was caused by his negligence.
+arz	الحب حاجة و الجواز حاجة تانية خالص.	Falling in love is one thing; getting married is another.	The bous  is no  e  to see  our so see .	Nen  o  o  to  o  o  o ther  o that  o to  o ther .	Love is need and passport is needless.	Love is something and the passport is something else pure.
+arz	الرواية دي عندها تلت أجزاء.	This novel consists of three parts.	Gree the  ous  ou  our  oues.	The s s s s oot s oot 	The novel Dee then read parts.	This story was read in pieces.
+arz	الساعة بطلت تشتغل.	The clock has stopped.	The s s s s a sery.	The sos  o  s aot 	The clock's on.	It's working!
+arz	الساعة تلاتة كويس؟	Would three o'clock be all right?	What's you sure to sur?	What?	The clock's good?	Is three o'clock okay?
+arz	السماعات دي منغير سلك.	These earphones are wireless.	This is s sus be this 	The s s s is s aot s.	The headphones are off the wire.	These headphones are wired.
+arz	الصبي ده مين؟	Who is that boy?	What's he phere?	What so??	That boy Min?	Whose boy is that?
+arz	الصورة دي اتّاخدت في نارا.	This photo was taken in Nara.	The s s s s s a s s se  s soen s see s soen.	This s s s is to  oot 	Photo D was taken in fire.	This picture was taken in a fire.
+arz	الصورة دي بتفكّرني بأيام طفولتي.	The photo takes me back to my childhood days.	"The s call s se  s sers an sesters an sesterse 	I cant to   to  to  o ther .	Picture Dee thinks of me in my childhood days.	This picture reminds me of my childhood days.
+arz	العربية المستعملة دي للبيع.	This used car is for sale.	The cost s s could so sers.	The s s s s is to  o that .	Used Arabic for sale.	Arabic used for sale.
+arz	الفيلم ده للأطفال.	That film is for children.	The bist s s s sers a ser.	The s s s is s oot to to .	This movie is for kids.	This movie is for children.
+arz	الكتاب هِنا	The book is here.	The e st s beet.	Gat 	The book is here.	The book is here.
+arz	الكرفتة الي انت لابسها حلوة.	That's a nice tie you're wearing.	The bous  s sur  the be the tore.	The s s s o  o  our.	The card you're wearing is sweet.	The note you're wearing is sweet.
+arz	اللغة الصينية أصعب من اللغات الأجنبية التانية.	Chinese is harder than other foreign languages.	Ore sast sas a sust an s aas seas a seas to seat.	The s s s to  s a  o  o  o  o  o ther  o that  o to  o ther .	Chinese is harder than other foreign languages.	Chinese is harder than other foreign languages.
+arz	اللغة الصينية أصعب من اللغات الأجنبية التانية.	Chinese is more difficult than other foreign languages.	Ore sast sas a sust an s aas seas a seas to seat.	The s s s to  s a  o  o  o  o  o ther  o that  o to  o ther .	Chinese is harder than other foreign languages.	Chinese is harder than other foreign languages.
+arz	المدرسة بتبتدي الساعة تمنية و نص.	School begins at eight-thirty.	The post se  s a s eas  in  an s aas seepe.	My can  s to  o  o ther  o to  o that  or .	School starts at the clock hoping for a script.	The school starts at one and a half o'clock.
+arz	المدرسة بتبتدي الساعة تمنية و نص.	School begins at half past eight.	The post se  s a s eas  in  an s aas seepe.	My can  s to  o  o ther  o to  o that  or .	School starts at the clock hoping for a script.	The school starts at one and a half o'clock.
+arz	المفروض نتعلم من التاريخ.	We should learn from history.	The see s a s are as a sere.	Lis  s to  o  s an to ther .	We're supposed to learn from history.	We are supposed to learn from history.
+arz	الوردة دي جميلة.	This rose is beautiful.	The list is surpy.	This s s is ao.	The rose is beautiful.	That flower is beautiful.
+arz	الوردة دي حلوة.	This rose is beautiful.	That s going boog.	This s s is ao.	The rose's sweet.	That flower is sweet.
+arz	الورد ده رحته مميزة.	These flowers have a unique smell.	The s s s s s s s s sery sers.	The s s s s oot s aot.	The roses have a special comfort.	The flowers are beautiful.
+arz	انا عايز توم يروح السوبرماركت و يشتري شوية بيض ولبن.	I want Tom to go to the supermarket and buy some milk and eggs.	I can to so do to so to so to soe to soe to soe to soe.	I cann t to  o  o t to  o  o t to  o  o to  o  o to  o  o to  o  out to  o ther .	I want Tom to go to the supermarket and buy some eggs and milk.	I want Tom to go to the supermarket and buy some eggs and coffee.
+arz	انت من فين ف كندا؟	Where in Canada are you from?	What's your not ang?	Where re you so??	You're from Finn, Canada?	Are you from Canada?
+arz	انت منين ف كندا؟	Where in Canada are you from?	What's your noat to ?	Are you sou so??	You're from Canada?	Where are you from in Canada?
+arz	ايميلي كتبت رسالة.	Emily wrote a letter.	She are an as a se.	The s s o  o s aot.	Emily wrote a letter.	Emily wrote a letter.
+arz	ايه اللي انت قاعد تقوله ده؟	What're you saying?	What's you don't know?	What so you so??	What are you saying that is?	What are you saying that is?
+arz	ايه اللي كين قاعد بياكله؟	What is Ken eating?	What's you doing to to st?	What so  o  o  o  ou?	What the hell was he eating?	Whose food is it?
+arz	ايه المبنى اللي بسقف أخضر ده؟	What is that building with the green roof?	What's that that I'm thing to store?	What so  o  o  o ?	What kind of green roof building is that?	What building is green with that roof?
+arz	بابايا بيحب البيتزا.	My father loves pizza.	My father  is a ber.	Mand to  an  o t to  o that  or .	Papaya loves pizza.	Dad loves pizza.
+arz	بتبص علي ايه بظبط	What specifically are you looking for?	Do you seen to see to 	Aou you sou  o  o ?	Exactly.	Excuse me, please.
+arz	بتتكلمي انجليزي؟	Do you speak English?	Do you speak Areang?	Do  you so??	Speaking English?	Do you speak English?
+arz	بجد مبتعرفش تسبح؟	Can you really not swim?	How are you saeak?	Are you sou ?	Seriously, you don't swim?	Seriously do you know how to swim?
+arz	بحبك.	I love you.	I live to.	I cant to .	Love you.	I love you.
+arz	بروح المدرسة الساعة سابعة.	I go to school at seven.	Oeve to see  oo toerstan.	I cant to  to ther .	In the spirit of school, it's seven o'clock.	The school spirit is seven o'clock.
+arz	بس انت مش موجود هناك.	But you're not there.	Bet you sist re toring to tor.	Be you so  o  o to 	But you're not there.	But you're not there.
+arz	بقى عازف بيانو.	He became a pianist.	My sas  s are s.	He wast to  to ther.	There's still a piano player.	He kept playing a piano.
+arz	بقى عمرها واحد و تمنين.	She turned eighty-one.	It's noe the  as  the  as  the  as  the e as you.	It s s to  o  to  o  o ther  oot to  o that .	She's only one year old and wishes.	She's only one year old and wishes.
+arz	بنتعلم من التاريخ إننا مبنتعلمش من التاريخ.	We learn from history that we do not learn from history.	I then  is to to the  ee the  ou the  oo se to toe toe toe toe toe toe toe toe.	I cant to  o t to  o  o t to  o  o ther  oot 	We learn from history. We learn from history.	We learn from history that we learn from history.
+arz	بيتر شكله شباب أوي.	Peter looks very young.	I like so stor  os.	Ken  o  to to ther.	Peter looks young.	Peter looks like a dude.
+arz	بيحبها.	He loves her.	He list to.	He s oot.	He loves her.	He loves it.
+arz	بيحب يكتب مقالات على ويكيبيديا	He loves writing articles for Wikipedia.	My faee  e  eas  e  an I can s ae  s aest.	Mas  o  o s aot 	He loves writing articles on Wikipedia.	He likes writing articles on Wikipedia.
+arz	بيعرف يتكلم ياباني كويس.	He speaks Japanese well.	I can so se  ore.	He cant to t to  o ther .	Spiff speaks good Japanese.	He spoke well Japanese.
+arz	تسلم إيديك!	Thank you!	Com you!	The s s oou!	Hand over your hand!	Give me your hands!
+arz	تسمح لي إني أسألك شوية؟	May I ask a couple of questions?	Coay I want to be that?	Ao you sou?	May I ask you something?	May I ask a bit?
+arz	تعبت من تعبي.	I'm tired of being tired.	I love toon  oo.	I cant to  o to to to .	I'm tired of being tired.	I'm tired.
+arz	توم بيسبح بسرعة أوي.	Tom swims very fast.	Tom was 't are to s ars.	Tom can't seat  oot.	Tom's swimming fast.	Tom swims fast.
+arz	توم بيمشي بشويش.	Tom walks slowly.	Tom was 't alook.	Tom can't seat  oot.	Tom Bemchie schweesh.	Tom's walking around.
+arz	توم قاعد بيمشي على مهله.	Tom walks slowly.	Tom was 't alook to tor.	Tom can't seat  o to to .	Tom's on his way.	Tom's walking slowly.
+arz	توم مات من كام يوم.	Tom passed away a few days ago.	Tom is 't aleast.	Tom can't seat  oot.	Tom died from Cam Day.	Tom died a day ago.
+arz	توم مبيعرفش يلعب تنس.	Tom can't play tennis.	Tom was 't alook.	Tom can't seat  oot.	Tom Meadowish plays tennis.	Tom doesn't play tennis.
+arz	توم مكنش عارف يبوس ماري ولا لاء علشان كدا مبسش	Tom wasn't sure if he should kiss Mary or not, so he didn't.	Tom was 't see   e  the ser  as  ars to as the e as tart.	Tom can't se t to  o  o  o  o ther  oot to  o  o ther .	Tom MacKenesh, Arif Ybus Mary, and no loyalty to Khada Misshi.	Tom didn't know what Mary was doing, but that's why he didn't know.
+arz	جاك بيعرف يكّلم فرنساوي.	Jack can speak French.	Jane s ske s so s some.	Jann  o  s to  o to  o that .	Jack Spiff speaks French.	Jack keeps speaking French.
+arz	جت فيك رصاصة؟	Were you shot?	What so you soan ?	What so you?	You got a bullet in you?	Did you get a bullet?
+arz	جدك لسه عيان؟	Is your grandpa still sick?	What do you say?	Bou so  o  o  ou se?	Grandpa's not an eye?	Is your grandfather still tired?
+arz	جريس كان شكلها معصبة.	Grace looked angry.	The s s s s s s s s somes on.	Many so s ao  oo.	Grace looked like she was a gangster.	Grace looked so mad.
+arz	جين جت من استراليا.	Jane comes from Australia.	We can't aee to sere.	Jane can  o to ther.	Jane Jet is from Australia.	Jane arrived from Australia.
+arz	حاول مرة تانية.	Try it again.	I think in to soon to 	The s s oo  o  oot.	Try again.	Try again.
+arz	حسب اللي سمعتُه، هو راح أمريكا عشان يدرس أحياء.	According to what I heard, he went over to America to study biology.	I m se the se  the  oo s so s the se  the se  the se  s soe s some thes s s s sed.	Anet  s an  to   to   the  an  to  the  an  to  o ther  o ther  o ther  o ther  o ther  o ther  o ther  o ther .	According to what I heard, America is going to study alive.	From what I heard, he went to USA to study biology.
+arz	حط الخاتم في صباع ماري.	He put the ring on Mary's finger.	The e s s be to see  one.	Me  s a  o  o t to  o that  or.	The ring fell into Mary's finger.	The ring fell into Mary's head.
+arz	خلاص على كده.	This is the end.	Let's have to s so there.	It's so ng to  o to .	That's it.	That's enough.
+arz	دراعي بيوجعني	My arm hurts.	I'm soring to .	Ge s ao  oo.	My shield hurts me.	My arm is hurting me!
+arz	ده أخويا الكبير.	He's my older brother.	His is a some.	This is s is aor.	That's my big brother.	He's my older brother.
+arz	ده الكتاب بتاع توني.	This is Tony's book.	It's Joan  s qur.	This is s is aor.	That's Tony's book.	It's Tony's book.
+arz	ده تقليد.	That's an imitation.	I want to soo.	This is is is ao..	It's a tradition.	It's a tradition.
+arz	ده عشان انتي بنت.	That's because you're a girl.	It's a a tor sto.	The s s o  o  oot.	That's when you're a girl.	It's because you're a girl.
+arz	ده غبي لدرجة انه مش هيخاف من حاجة خطر.	He is too dumb to fear danger.	It ss sas a s a s some that I sas 's not some.	He want to  to  to  o ther .	This is so stupid he's not afraid of a dangerous need.	He's so stupid that he's not afraid of a dangerous thing.
+arz	ده قراري.	This is my choice.	He wist in to.	This is is ao..	That's my decision.	It's my decision.
+arz	ده كتابك.	It's your book.	It's a you.	This s s oot 	This is your book.	It's your book.
+arz	دي مشكلة كبيرة	That's a serious problem.	This is not some.	It's s oot 	It's a big problem.	That's a big problem.
+arz	رحت بوسطن مع توم و ماري.	I went to Boston with Tom and Mary.	I don't know the  oo  s a some.	I cant to  o t to  o to  o ther.	I left Boston with Tom and Mary.	I went to Boston with Tom and Mary.
+arz	رفع إيدو.	He raised his hands.	I sis  he ponn.	He to s aot 	Elevate Edo.	He raised Edo.
+arz	روح ساعدهم يا بضّ.	Go and help them, Bud.	He was  te  the  as  te  as tar.	Pou soe  o  o to  o to ther.	Help them out, egg.	Help them out, egg.
+arz	ساعدوا بعض في الواجب.	They helped each other with homework.	He wast to to s tor.	Lis  o t to  o ther .	Help each other on duty.	Help each other on duty.
+arz	ساكنة فين؟	Where do you live?	Where are you soean?	Where re you so??	A resident of Finn's?	Where do you live?
+arz	شفت ده قبل كده.	I've seen that.	I want to  oo  oo soo.	I want to  o t to  o ther.	I've seen it before.	I saw that before that.
+arz	شكرني.	He thanked me.	I have to .	I cant to t.	Thank me.	He thanked me.
+arz	شكلنا وقعنا ففخ.	It looks like we fell into a trap.	Non s so dong.	I can  to  o t to  o ther.	We made a trap.	We looked set up.
+arz	ضربته قلم.	She slapped his face.	I don't know.	He wast to  o ther.	He was hit by a pen.	He was hit by a pen.
+arz	طول محنا عايشين لازم نشتغل.	As long as we live, we have to work.	Tom was 't toe tor.	I cant to  to  to  o  o ther  oot 	Long as we live, we have to work.	The length of time we have to work.
+arz	عايز أسمع أخبار حلوه.	I want to hear good news.	We want to be to to to to toe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe toe t	I cant to  o to  o to to  o.	I need to hear the sweet news.	I want to hear some good news.
+arz	عايز أموت مع جتر ياني.	I want to die with Getter Jaani.	I can to se   e  the  as  a a re.	I cant to  o t to  o to  o ther.	I want to die with a Yani guitar.	I want to die with a rat.
+arz	عايز اشوفك قبلمّا تمشي.	I want to see you before you go.	I want to  to  to  to  to  to  to to toe to re.	I wan  o  o t to  o to  ou.	I want to see you before you walk.	I want to see you before you go.
+arz	عايز الشنطة دي.	I want that bag.	I want to soo.	I cant to  o to to .	I need the bag.	I want this bag.
+arz	عايز ايه؟	What do you want?	What's your not?	What so??	What do you want?	What do you want?
+arz	عايز جيتار.	I want a guitar.	See was  ares me.	I cant to to to .	I need a guitar.	I want a guitar.
+arz	فضلت تشتغل.	She kept working.	I want to soo.	She so  o  o to to .	I'd rather work.	She kept working.
+arz	فضل يبص عليّه.	He fixed his eyes on me.	He is a dong.	Se can  to to .	Pleasure looks at him.	He stared at me.
+arz	فقد السيطرة على العربية عند صنية واتقلبت.	He lost control of the car at a roundabout and it flipped.	Mary ss she s sord the sord to sore.	He to  s to  o  s to  o the  o to  o that  oot to  o ther .	He lost control of the Arabic at Sunnya and fluctuated.	He lost control of Arabic at Sunnya and fluctuated.
+arz	في الوقت ده مسمعناش غير كلام عن حرامية وجرايم قتل والناس اللي ماتت من الجوع.	During that time, we only heard about thieves, about murders, about men who had died of hunger.	It ss nee  s sous  the post to see  ou so toe soon the seas  on to see.	I ton't se t to   to   to   the  o  o  o  o the  o  o that  o ther  oot to  o  o  o  o ther  oot 	At this time, we heard nothing but talk of a protector, and Grimm killed, and the people who died of hunger.	At that time we heard nothing but talk about the inviolability and the tragedy that killed the people who died of hunger.
+arz	في زلازل كتير في اليابان.	Earthquakes frequently hit Japan.	The pist s s s s s s s se the se s see  the e as  an.	The s s o  o  o s aot 	In a lot of earthquakes in Japan.	Many earthquakes in Japan.
+arz	فين الأسنسير؟	Where is the elevator?	Where's Merning?	Where re you so?	- In the ancestor? - Mm-hmm.	Where's the car?
+arz	في وقت فراغي بحب أسمع موسيقى.	In my free time, I like listening to music.	She peest s se  s see s somes a sest.	I cant to  o t to  o ther.	In my spare time I love to hear music.	In my spare time I love music.
+arz	كدب علينا.	He lied to us.	Ken s sher.	Ie s oo  o.	A bear on us.	He lied to us.
+arz	كل البرامج دي ببلاش.	All of these programs are free.	His the  oo s the  ee to see.	The sos s is to  oot.	All the De Blash programs.	All these programs are free.
+arz	كل الدول مزيفة.	All countries are fake.	I as  s going to go.	The sos s is aot 	All countries are fake.	All countries are fakes.
+arz	كلمات جديده بتتخلق كل سنه.	New words are created each year.	He sast the  as  a  as  a te  as  e the e as toe tast.	The s s s o  o s a s aot  o ther .	New words create every year.	New words create each year.
+arz	كمان مرة.	Once again.	Ken s shos.	Nas  oo.	It's a violin once.	Same time.
+arz	كنت هنا امبارح.	I was just here yesterday.	I want toe soore.	It s s e  o  o  o ther  oot 	I was here joking.	I was here yesterday.
+arz	لازم اروح الحمام.	I have to go to the toilet.	I was  to toe toe toe toe toe.	I can  o  o to to  o ther.	I have to go to the bathroom.	I have to go to the bathroom.
+arz	لازم تتكلم بالإنجليزي هنا.	You have to speak English here.	You seell the post the  s s do  the was  there s so s see .	You ren't se t e  o  o  o  o ther  o to  o  o  out 	You need to speak English here.	You must speak English here.
+arz	لازم تركب الباص ده عشان توصل المتحف.	You have to get on that bus to go to the museum.	You suld the  ou to toe to toe to toe to toe toe toe toe toe toe toe toe toe toe toe toe toe toe.	You ren't se t e  o  o  o  ou the  o  o  o  ou ther  o to  o  ou ther s aot 	You're gonna have to get on that bus as soon as you get the museum.	You should get on that bus when you get to the museum.
+arz	لازم ما تتكلمش هنا.	You should not talk here.	You seen  like to the serstand.	You ren't se to  o  o  o ther  oot 	You mustn't talk here.	You shouldn't talk here.
+arz	لازم نشتغل طول ما إحنا عايشين.	As long as we live, we have to work.	I then to se  to  to  the  oo  the  e  the  as  to  toe toe .	We cane to  o  o  to  o ther  oot 	We have to work as long as we live.	We must work as long as we live.
+arz	لازم نعمل دا بنفسنا	We have to do this by ourselves.	Where is 't toe to toe to se to 	We can  o  o  o t to  o ther 	We're gonna have to do it ourselves.	We have to do this ourselves.
+arz	لبست جاكيتّها.	She put on her sweater.	The s s me me tome.	I want to  o to ther.	She wore her jacket.	She wore her jacket.
+arz	لما كنت طفل كنت خجول أوي.	When I was a kid, I was very shy.	It's a mo s a s a s a post.	I to not to  o  to  o  o the  o  o that  o to  o ther .	When I was a kid, I was shy.	When I was a child I was shy.
+arz	لمّا متحبش الناس، همّ كمان مش هيحبوك.	When you dislike others, you are disliked by them in turn.	It's not the sore then  ou so to soot to toe toe toe toe .	Aen  o   to  s an  to  o t ther  o ther  o to  o  o  o ther  oot 	When people are desperate, they don't like you.	When people don't like you, they don't like you.
+arz	لمّا متحبيش الناس، همّ كمان مش هيحبوكي.	When you dislike others, you are disliked by them in turn.	It's not the se  then  ou  the toe to soout the  as  on to soou.	Aen   o  s to   s an  to  o  to  o  o  ou that  s to  o  o ther  o ther  o to  o  o  out ther  oot 	When people are in love, they're like they don't like you.	When people like you, they don't like you either.
+arz	لو أنت في باريس، تقدر تروح تزور اللوفر.	If you're in Paris, you can go and visit the Louvre.	We goe to go to go to go to go to go 	You cane to  e  ou  to  o  o  ou the  o  o  ou that  o t to  ou ther  o to  o  ou ther  o to  o  ou ther  o to  o  ou ther  o to  o  ou ther  oot 	If you're in Paris, you can go visit the Louvre.	If you were in Paris, you could go visit the Louvre.
+arz	لو سمحت خلي الموضوع ده سر.	Please keep it secret.	Peee s se  ou  our s soest.	List s e  o  o ther .	Please keep this to yourself.	Please keep this a secret.
+arz	ليه توم قلقان جدا؟	Why does Tom worry so much?	When's the pant?	What so ?	Why is Tom so worried?	Why are Tom so nervous?
+arz	مئات من الناس بدأوا يصوروا دونالد.	Hundreds of people started taking pictures of Donald.	I don't neent to port the sers on to toe.	The s s ous  o  o t to  o  o ther .	Hundreds of people are starting to shoot Donald.	Hundreds of people have begun to shoot Donald.
+arz	ما افتكرش ان الفقر عيب.	I think being poor is nothing to be ashamed of.	I don't know the word to .	I don't ken  o t to  o ther .	I didn't think poverty was a flaw.	I don't think being poor is a shame.
+arz	ما افتكرش ان في أي عيب ف كون أي حد فقير.	I think being poor is nothing to be ashamed of.	I don't know to  o  o  to  to port.	I don't to  o  o  o the  o to  o  o ther .	I didn't think that there was anything wrong with being any poor person.	I think there's nothing wrong with being poor.
+arz	ما تلفّش و تدور.	Don't avoid my question.	Don't know to do to do.	We don't se t to  o  o  o ther 	You don't talk and spin.	Don't talk and turn.
+arz	ماتنسناش!	Don't forget about us!	We are you?	You are to  ou 	Matsinach!	Don't forget!
+arz	ماري بتتكلم ياباني بشويش.	Mary spoke Japanese slowly.	My nas sis  please.	Mary are s s ao  o to  o.	Mary speaks Japanese with grill.	Mary spoke Japanese a bit.
+arz	ما عملتش حاجة غلط.	I haven't done anything wrong.	We didn't tee to ther.	I don't not to to  o ther.	What I did was wrong.	I didn't do anything wrong.
+arz	ماعنديش إخوات صبيان.	I don't have any brothers.	I don't know me that Tom.	I have to  oot to to to .	I don't have two boys' sisters.	I don't have any brothers.
+arz	ما فيش وقت نضيعو.	There is no time to be lost.	I don't know the  and.	It's not to to to that.	There's no time to waste.	There's no time to lose.
+arz	ماقدرش أقول لها دلوقتي. الموضوع مبقاش بالبساطة دي.	I can't tell her now. It's not that simple anymore.	I tond to soon s so stast she sors the sors to some.	I don't not to  o  to  o ther  oot to  o  o ther .	I can't tell her right now.	I can't tell her now. This is simply not the point.
+arz	ماكنش عارف كده.	He didn't know that.	I don't know.	I don't not to  o to ther.	MacKench knows that.	I don't know that much.
+arz	ماما قطعت الكيكة.	My mother cut the cake.	I till it ther  is a do.	Mayy sas  o  o s aot .	Mama cut the cake.	Mom cut the cake.
+arz	متقاطعناش.	Don't interrupt our conversation.	Non't know.	We can  o to to ther.	Intersect.	We crossed paths.
+arz	متى قطعت اجازتك الصيفيه؟	When are you going on summer vacation?	What's you don't know?	What you sou?	When did you get your summer off?	When did you leave your summer?
+arz	محدش هيعرف.	No one will know.	Non to not to .	Non't soot 	He doesn't know.	No one knows.
+arz	محفظتي ضاعت.	I have lost my wallet.	None you.	I cant to  o to ther.	My wallet's gone.	My wallet is gone.
+arz	مرة تانية.	Once again.	My nast in s sory.	It's s aoing.	Again.	Again.
+arz	مش دي سودا؟	Isn't it black?	What's your not?	What so??	Isn't it black?	Isn't that so?
+arz	مش شايف أي مشكلة.	I don't see any problems.	The sis  is are ing.	I don't to to to .	There's no problem.	There's no problem.
+arz	مش شايف انه غريبة حبتين؟	Don't you think it's too strange?	What's you don't know?	Wow don't to  ou to ?	Isn't he weird? Two pills?	Isn't he a weirdo?
+arz	مش فاهم انت عايز تقول إيه.	I don't understand what you're saying.	I don't know the  an  to soon to what Tom.	I don't ken  o  o t to  o to  o ther .	I don't understand. You want to say eh.	I don't understand what you're saying.
+arz	مش فاهم انت قاعد تقول إيه.	I don't understand what you're saying.	I don't know the  an  to soon to .	I don't not to  o  o t to  o  o ther .	I don't understand. You're just saying eh.	I don't understand what you're saying.
+arz	مش فاهمة.	I do not understand.	I don't know.	I don't to to to .	I don't understand.	I don't understand.
+arz	مش فاهمك.	I do not understand you.	I don't know.	I don't ke to  o to .	I don't understand.	I don't understand you.
+arz	مش فاهم منك حاجة.	I do not understand you.	I don't know the wast to .	I don't ken  o to to  o to ther.	I don't understand what you need.	I don't understand a thing.
+arz	مصر في الشرق المتوسط ولا في شمال أفريقيا؟	Is Egypt in the Middle East or in North Africa?	What do you soeak Tom was that I sist do s 't know?	What s se t s a e s ao?	Egypt in the Middle East or North Africa?	Is Egypt in the Middle East or in North Africa?
+arz	مصر فيها مسيحيين؟	Are there Christians in Egypt?	Where's Ment to sore?	What?	Egypt has Christians?	Is Egypt Christian?
+arz	مصر مش بس أهرامات.	Egypt isn't just pyramids.	He wistinnes areat.	Nane s oo  o  oot 	Egypt is not just pyramids.	Egypt is not just a pyramid.
+arz	مصر مش بس أهرامات.	There is more to Egypt than just pyramids.	He wistinnes areat.	Nane s oo  o  oot 	Egypt is not just pyramids.	Egypt is not just a pyramid.
+arz	معرفهاش.	I don't know her.	I don't know.	I don't to to to.	I don't know.	She doesn't know.
+arz	معظم الوقت بيلعب في الجنينه	He often plays in the garden.	It's not the post 	The s s s o  s aot s aot 	Most of the time, he plays in the fetus.	Most of the time he plays in the garden.
+arz	معيش حاجه من دول	I don't own one of those things.	What's not toe toe.	I to  o  o  o  o  o ther .	I don't have a need from Dol.	I have nothing to do with this.
+arz	مفاصلي بتوجعني.	My joints ache.	It's noe me this.	The sos  o  o  o ther.	My knuckles are hurting me.	My knuckles hurts me.
+arz	مفيش أي مشاكل.	There are no problems.	The sist me me.	The s s is ao.	There's no problem.	There's no problem.
+arz	ملحقتش القطر.	I didn't catch the train.	The dos 't see  on me.	I cant to  o to to to .	An attachment to the diameter.	Please check the diameter.
+arz	ممكن أسأل شوية أسئلة؟	May I ask a couple of questions?	What do you saeat to as ?	Wo  ou  o  o  ou to ?	Can I ask you some questions?	May I ask some questions?
+arz	ممكن تتصاغ بطريقة تانية؟	Can it be phrased in another way?	What do you seen to sare?	You are you sou  o  ou to ?	Can it be drafted in a second way?	Can it be phrased in another way?
+arz	ممكن تخدني السيما؟	Could you take me to a movie?	What do you saeat to ?	You are you sou  o  ou the  o  ou the  o  ou ther 	Can you take me to the simma?	Will you take me to the shop?
+arz	ممكن كوباية قهوة لو سمحت؟	May I have a cup of coffee, please?	Where are you soen  to wast to se?	We you sou  o  o  ou?	Can I have a cup of coffee, please?	Can I have a cup of coffee, please?
+arz	من فضلك سامحني.	Please forgive me.	I can  s a coult.	Fle s a  oo.	Please forgive me.	Please forgive me.
+arz	مين أكتر حد بتحترمه في حياتك؟	Whom do you respect most in your life?	Who are you saen to to to wast to toe?	What you sou?	Who's the most respected person in your life?	Whom do you respect most in your life?
+arz	مين جيّ معايه؟	Who's coming with me?	What's Morn to se?	What so you?	Who's Jay with?	Who's coming with me?
+arz	نانسي ابتسمت و هي فرحانة.	Nancy smiled happily.	Nane ss so peas.	Nanny so s aot.	Nancy smiled and she's hilarious.	Nancy smiled happy.
+arz	نانسي عندها بيانو.	Nancy has a piano.	My was a tant.	Nanny sas  oo.	Nancy has a piano.	Nancy has a piano.
+arz	نانسي كان شكلها تعبانة خالص.	Nancy looks so tired.	Non't know to work.	Nanny so s ao.	Nancy looked purely tired.	Nancy looks so tired.
+arz	نانسي مبتلعبش تنس.	Nancy doesn't play tennis.	Nane ss no sork.	Nanny soong.	Nancy's a tennis player.	Nancy plays tennis.
+arz	نضف المرايا.	Clean the mirror.	I'm going to sist.	I cant to  o to to .	Clean up the mirrors.	Wipe the mirrors.
+arz	هاظبط المنبه على الساعة سبعة.	I'll set the alarm for seven o'clock.	The e s coul  s soe s soes.	The s s s is to  o  o ther.	Set the alarm at seven o'clock.	I'll set the alarm at seven o'clock.
+arz	هامشي كمان شوية.	I'm about to leave.	Non't sally.	Not s aot 	Fringe violin barbecue.	It's fairly marginal.
+arz	هتمي شكلها فرحانه أوي.	Hitomi looked very happy.	It's noary was a sore.	Se can  o  o to to ther.	Take care of her hilarious looks.	Take care of what she looks like.
+arz	هنبتدي أوّل ما هيّ تيجي.	As soon as she comes, we will begin.	I then  is the  ee to the e to se to ser toe toe toe toe toers.	I cant to   to  o  o ther  oot 	We're gonna look like the first Tiggie.	We'll start as soon as she comes.
+arz	هو التقرير ممكن يبقى صادق؟	Can the report be true?	Are you sist re sinn that?	What so  s ao?	Is the report possible to remain honest?	Is the report possible to remain honest?
+arz	هو ساكن في العمارة دي؟	Does he live in this building?	What se e  is be?	What so  o  o  ou se?	He's a resident of architecture D?	Is he living in this building?
+arz	هو مابيتكلمش ياباني في البيت.	He doesn't speak Japanese at home.	The sis  is no s somes somestor.	He cant to  o ther .	He's not speaking Japanese at home.	He doesn't speak Japanese at home.
+arz	هي القطة فوق الكرسي ولا تحته؟	Is the cat on the chair or under the chair?	What's you surd the tord?	What sou se?	Is the cat on the chair, not under it?	Is she the cat on the chair and not under it?
+arz	هي دي النهاية.	This is the end.	This is a reas.	Shis s s oo  oot.	It's the end.	It's the end.
+arz	هي ف الحمام.	She's in the restroom.	The e s see  on.	She cas  o to to .	She's in the bathroom.	She's in the bathroom.
+arz	واحدة وقعت من مركب في البحر.	A woman fell from a ship into the sea.	Non  ane s a s so s ser  s so dons ser sers an s some.	Nance  s a  o t to  o that  or.	One fell off a boat at sea.	One fell off a boat in the sea.
+arz	واضح إنك غلطان.	Clearly you are mistaken.	I cant to soe toe.	I can  o  o t to  o to  o to  o to  o ther.	You're obviously a mistake.	Obviously, you're a mistake.
+arz	وحشتني.	I miss you.	I am  s ao.	I cant to to .	My monster.	She accused me.
+arz	يا راجل أنا لسة شايفها ع الأخبار، انت هتشككني ف نفسي؟	Man, I just saw it on the news! Damn, you're making me doubt my own eyes!	What so e to Mary want to say to se to se to se tant to say 	Are you se t se?	Hey, man, I'm not gonna tell her the news. You're gonna question me myself?	Man, I'm sorry for the news, are you gonna question me myself?
+arz	يلّا بسرعه!	Hurry up.	Late she?	Eane s aot 	Hurry up!	Come on, hurry up!

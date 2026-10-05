@@ -2,3 +2,5 @@ torch>=2.0.0
 transformers>=4.35.0
 sentencepiece>=0.1.99
 numpy>=1.24.0
+sacrebleu>=2.4
+sacremoses>=0.1
